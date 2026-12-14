@@ -1,0 +1,2803 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head><script type='text/javascript' nonce='eL7M1Qn7SRTvmyXrkBVL1w==' src='https://contribution.usercontent.google.com/IzxVbvDavIjWYIwDR4xdVX5r70qmzqj_CHOHwnPyaUpCz50Ibd-qiykL3u2ldLdotIO9AOvQJBv3Xpa_ONWqT_Qa_K-YjO0Yg_ua6rHTNG5kVgvIxHU4PY6DHIZwMFGoiD0HzaThs1x5PepgVjjkv6hiH-AwqJvb7kDTcHljRHOc6VxT74ucOayYBCs08x-ckPYbxIk0YznrqzAZ70q376Z1VoroOeEVVvqQuWez_viA4h9tZzxJ2tZ2qKHUnPUUa19O6lBLZm0VWGDMdbrK5CDRdjq_3iVw8VnuPax6IScVMtq_WkIm8etMHLsXRAyf1265yCA-e2tu0KalKAfeK101FMxhvPf9hr7GKZxyvp17Mw7AxSeGKH17Blq7r1d0MYXsZPVgojhUhB9lMmEYIKYozv1kx4g21K-xajGN5DiVuw0BqIqjGNL-uPie62FW5h7Lc7dFC00McLEbffAk7b7Ipo4Ua2_M1vNgfkZJmujlwtuJ8SS3Q5P2xckgzP09JZHYrl1kOdPoNcOA-YUHbJP_j84zcgceWkmfPm9j4X2_FApwE-ahcWweamh9LwZ6twNReKkndx7q4UZ7JOaJW89HiTBTrWXqUDYo6dStBndUN7tntHGb6wnVCuABq1-tyR-a6ySBFdfKd5s0SWqsycXBEek0H2DISi-JLvHUv-xn93WRr2-1oxAhHsb8M3JtbTLwNYKIWKPPYAXv_AFY4j8z4b6f43g47oc98DbAw7lSExDGzHPqUSpzopk7sTsewKVISSSYNeifFeu9E_YU0A7baO-k52eNeprVl7CHUwLfWL1yL761kwPbwmzUhQ9yHN1ndfgZ_pS0M3rV-rxZSMM4khTOQHo8QjDi3s0ydhH8OhxOE8Q'></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="narrative">
+  <meta name="design-style" content="riso">
+  <title>從找得到變成找得準：培養資訊檢索與數位素養｜圖書館互動闖關營</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Noto+Sans+TC:wght@400;500;700;900&family=Space+Mono:wght@400;700&family=Work+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@1.43.0/dist/umd/lucide.min.js"></script>
+  <style>
+    :root {
+      color-scheme: light;
+
+      /* Page and surfaces (Riso) */
+      --background: #f7f3ea;
+      --surface-container-low: #ffffff;
+      --surface-container: #efe8d8;
+      --surface-container-high: #fff8b3;
+
+      /* Ink */
+      --on-surface: #1d2a5a;
+      --on-surface-variant: #3d4775;
+
+      /* Rules */
+      --outline: #1d2a5a;
+      --outline-variant: #c3c6d9;
+
+      /* Accents */
+      --primary: #006aa8;
+      --on-primary: #ffffff;
+      --primary-container: #ffe800;
+      --on-primary-container: #1d2a5a;
+      --secondary: #ff52b4;
+      --tertiary: #d00074;
+      --error: #c0262d;
+      --on-error: #ffffff;
+
+      /* Semantic */
+      --positive: #146c2e;
+      --positive-surface: #dcfce7;
+      --warning: #92400e;
+      --warning-surface: #fef3c7;
+      --error-surface: #fee2e2;
+      --focus: #006aa8;
+
+      /* Data series */
+      --data-1: #0078bf;
+      --data-2: #d00074;
+      --data-3: #1d2a5a;
+      --data-4: #d9531e;
+      --data-context: #b4b8cc;
+
+      /* Typography */
+      --font-headline: 'Noto Sans TC', 'Archivo', sans-serif;
+      --font-body: 'Noto Sans TC', 'Work Sans', sans-serif;
+      --font-label: 'Space Mono', 'Noto Sans TC', monospace;
+
+      /* Narrative Type Scale */
+      --display-size: clamp(2.125rem, 1.4rem + 2.8vw, 3.625rem);
+      --headline-size: clamp(1.5rem, 1.15rem + 1.4vw, 2.25rem);
+      --subhead-size: clamp(1.125rem, 1rem + 0.5vw, 1.375rem);
+      --body-size: clamp(1rem, 0.96rem + 0.2vw, 1.0625rem);
+      --label-size: clamp(0.75rem, 0.72rem + 0.12vw, 0.8125rem);
+
+      /* Spacing Scale (4pt base) */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+      --space-3xl: 5.5rem;
+
+      /* Shape */
+      --rounded: 0.25rem;
+      --rounded-lg: 0.5rem;
+      --rounded-full: 9999px;
+
+      /* Riso Effects */
+      --misregister: 3px 2px 0 rgb(255 82 180 / 0.85);
+      --ink-border: 2px solid var(--outline);
+      --ink-border-subtle: 1px solid var(--outline-variant);
+      --offset-pink: 5px 5px 0 var(--secondary);
+      --offset-blue: 5px 5px 0 var(--primary);
+      --offset-sm: 3px 3px 0 var(--primary);
+      --offset-sm-pink: 3px 3px 0 var(--secondary);
+      --halftone: radial-gradient(rgb(29 42 90 / 0.08) 1px, transparent 1.2px);
+      --halftone-size: 6px 6px;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+
+    /* Base reset */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      scroll-behavior: smooth;
+    }
+    header { position: static !important; }
+
+    body {
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.65;
+      color: var(--on-surface);
+      background-color: var(--background);
+      background-image: var(--halftone);
+      background-size: var(--halftone-size);
+    }
+
+    button, input, select, textarea {
+      font-family: inherit;
+      font-size: inherit;
+      color: inherit;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    .page-grid {
+      display: grid;
+      gap: var(--space-xl);
+      padding: var(--space-lg);
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+    .page-grid * { min-width: 0; }
+
+    /* Typography */
+    .misregister {
+      font-family: var(--font-headline);
+      font-weight: 900;
+      letter-spacing: 0;
+      line-height: 1.15;
+      color: var(--primary);
+      text-shadow: var(--misregister);
+      margin: 0;
+    }
+
+    .display-title {
+      font-size: var(--display-size);
+    }
+
+    .stage-title {
+      font-size: var(--headline-size);
+    }
+
+    .subhead {
+      font-family: var(--font-headline);
+      font-weight: 800;
+      font-size: var(--subhead-size);
+      line-height: 1.35;
+      color: var(--on-surface);
+      margin: 0;
+    }
+
+    .prose-narrow {
+      max-width: 65ch;
+      margin: 0;
+    }
+
+    .highlight-flood {
+      background-color: var(--primary-container);
+      color: var(--on-primary-container);
+      padding: 0 var(--space-xs);
+      font-weight: 700;
+      border-radius: var(--rounded);
+    }
+
+    .kicker-magenta {
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--tertiary);
+      margin: 0;
+    }
+
+    /* Stamp Labels */
+    .stamp {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      background-color: var(--primary);
+      color: var(--on-primary);
+      border-radius: var(--rounded-full);
+      padding: var(--space-xs) var(--space-md);
+      line-height: 1.4;
+    }
+
+    .stamp-zh {
+      text-transform: none;
+      letter-spacing: 0;
+    }
+
+    .stamp-yellow {
+      background-color: var(--primary-container);
+      color: var(--on-primary-container);
+      border: var(--ink-border);
+    }
+
+    .stamp-done {
+      background-color: var(--positive);
+      color: var(--on-primary);
+    }
+
+    /* Ink Blocks */
+    .ink-block {
+      background-color: var(--surface-container-low);
+      border: var(--ink-border);
+      border-radius: var(--rounded-lg);
+      box-shadow: var(--offset-pink);
+      padding: var(--space-lg);
+    }
+
+    .ink-block-blue {
+      background-color: var(--surface-container-low);
+      border: var(--ink-border);
+      border-radius: var(--rounded-lg);
+      box-shadow: var(--offset-blue);
+      padding: var(--space-lg);
+    }
+
+    .ink-block-yellow {
+      background-color: var(--surface-container-high);
+      border: var(--ink-border);
+      border-radius: var(--rounded-lg);
+      box-shadow: var(--offset-blue);
+      padding: var(--space-lg);
+    }
+
+    .recessed-panel {
+      background-color: var(--surface-container);
+      border: var(--ink-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-sm);
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-lg);
+      border: var(--ink-border);
+      border-radius: var(--rounded);
+      font-family: var(--font-body);
+      font-weight: 700;
+      font-size: var(--body-size);
+      cursor: pointer;
+      transition: transform var(--dur-micro) var(--ease-out),
+                  box-shadow var(--dur-micro) var(--ease-out),
+                  background-color var(--dur-short) var(--ease-in-out);
+      text-decoration: none;
+    }
+
+    .btn:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    .btn-primary {
+      background-color: var(--secondary);
+      color: var(--on-surface);
+      box-shadow: var(--offset-sm);
+    }
+    .btn-primary:hover:not(:disabled) {
+      transform: translate(2px, 2px);
+      box-shadow: 1px 1px 0 var(--primary);
+    }
+    .btn-primary:active:not(:disabled) {
+      transform: translate(3px, 3px);
+      box-shadow: none;
+    }
+
+    .btn-secondary {
+      background-color: var(--primary-container);
+      color: var(--on-primary-container);
+      box-shadow: var(--offset-sm);
+    }
+    .btn-secondary:hover:not(:disabled) {
+      transform: translate(2px, 2px);
+      box-shadow: 1px 1px 0 var(--primary);
+    }
+    .btn-secondary:active:not(:disabled) {
+      transform: translate(3px, 3px);
+      box-shadow: none;
+    }
+
+    .btn-ghost {
+      background-color: var(--surface-container-low);
+      color: var(--on-surface);
+      box-shadow: var(--offset-sm-pink);
+    }
+    .btn-ghost:hover:not(:disabled) {
+      background-color: var(--surface-container-high);
+      transform: translate(2px, 2px);
+      box-shadow: 1px 1px 0 var(--secondary);
+    }
+
+    .btn-sm {
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      font-size: var(--label-size);
+    }
+
+    /* Header / Masthead */
+    .masthead {
+      display: grid;
+      grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
+      gap: var(--space-lg);
+      align-items: start;
+      padding-top: var(--space-md);
+    }
+
+    .masthead-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+      margin-bottom: var(--space-md);
+    }
+
+    .masthead-lead {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+
+    /* Passbook / Quest Tracker */
+    .passbook {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+
+    .passbook-metrics {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-sm);
+    }
+
+    .metric-tile {
+      background-color: var(--surface-container-low);
+      border: var(--ink-border);
+      border-radius: var(--rounded);
+      padding: var(--space-sm) var(--space-md);
+    }
+
+    .metric-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      display: block;
+    }
+
+    .metric-value {
+      font-family: var(--font-headline);
+      font-size: 1.75rem;
+      font-weight: 900;
+      font-variant-numeric: tabular-nums;
+      color: var(--on-surface);
+      line-height: 1.2;
+    }
+
+    .stamp-rack {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: var(--space-sm);
+    }
+
+    .stamp-slot {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-xs);
+      min-height: 58px;
+      padding: var(--space-xs);
+      border: 2px dashed var(--outline);
+      border-radius: var(--rounded);
+      background-color: var(--surface-container-low);
+      color: var(--on-surface-variant);
+      text-decoration: none;
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform var(--dur-micro) var(--ease-out), background-color var(--dur-short) var(--ease-out);
+    }
+
+    .stamp-slot:hover {
+      transform: translateY(-2px);
+      background-color: var(--surface-container);
+    }
+
+    .stamp-slot.unlocked {
+      border-style: solid;
+      background-color: var(--primary-container);
+      color: var(--on-primary-container);
+      box-shadow: 2px 2px 0 var(--primary);
+    }
+
+    .passbook-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+
+    /* Section Dividers & Stage Layout */
+    .stage-section {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-lg);
+      padding-top: var(--space-xl);
+      border-top: 2px solid var(--outline);
+    }
+
+    .stage-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: var(--space-md);
+    }
+
+    .stage-header-main {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+      max-width: 68ch;
+    }
+
+    /* Hint / Clue Drawer */
+    .clue-box {
+      background-color: var(--surface-container-high);
+      border: var(--ink-border);
+      border-radius: var(--rounded-lg);
+      box-shadow: var(--offset-sm);
+      padding: var(--space-md) var(--space-lg);
+    }
+
+    .clue-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+    }
+
+    .clue-title {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-sm);
+      font-weight: 800;
+      font-size: var(--subhead-size);
+      color: var(--on-surface);
+      margin: 0;
+    }
+
+    .clue-body {
+      margin-top: var(--space-md);
+      padding-top: var(--space-md);
+      border-top: 1px dashed var(--outline);
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+
+    .clue-body[hidden] {
+      display: none;
+    }
+
+    .clue-item {
+      background-color: var(--surface-container-low);
+      border: var(--ink-border);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+    }
+
+    .clue-item strong {
+      display: block;
+      color: var(--primary);
+      margin-bottom: var(--space-xs);
+    }
+
+    /* Interactive Grids & Container Queries */
+    .stage-grid-asymmetric {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+      gap: var(--space-lg);
+      align-items: start;
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
+      gap: var(--space-lg);
+    }
+
+    .card-wrapper {
+      container-type: inline-size;
+    }
+
+    .task-panel {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+
+    /* Stage 1: Library Classification Mnemonic Strip & Book Matcher */
+    .ccl-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(170px, 100%), 1fr));
+      gap: var(--space-sm);
+    }
+
+    .ccl-chip {
+      background-color: var(--surface-container-low);
+      border: var(--ink-border);
+      border-radius: var(--rounded);
+      padding: var(--space-sm);
+      font-size: var(--label-size);
+    }
+
+    .ccl-chip .ccl-code {
+      font-family: var(--font-label);
+      font-weight: 700;
+      color: var(--primary);
+      display: block;
+    }
+
+    .ccl-chip.featured {
+      background-color: var(--primary-container);
+    }
+
+    .book-task-list {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+
+    .book-card {
+      background-color: var(--surface-container);
+      border: var(--ink-border);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+
+    .choice-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+
+    .choice-btn {
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      border: var(--ink-border);
+      border-radius: var(--rounded);
+      background-color: var(--surface-container-low);
+      color: var(--on-surface);
+      font-weight: 700;
+      font-size: var(--label-size);
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out), transform var(--dur-micro) var(--ease-out);
+    }
+
+    .choice-btn:hover {
+      background-color: var(--surface-container-high);
+      transform: translateY(-1px);
+    }
+
+    .choice-btn.selected {
+      background-color: var(--primary);
+      color: var(--on-primary);
+      box-shadow: 2px 2px 0 var(--secondary);
+    }
+
+    .choice-btn.correct {
+      background-color: var(--positive);
+      color: var(--on-primary);
+      box-shadow: 2px 2px 0 var(--outline);
+    }
+
+    .choice-btn.wrong {
+      background-color: var(--error);
+      color: var(--on-error);
+    }
+
+    /* Simulated Search Console */
+    .search-sim {
+      background-color: var(--surface-container-low);
+      border: var(--ink-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+
+    .search-bar-mock {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-sm);
+      padding: var(--space-sm) var(--space-md);
+      border: var(--ink-border);
+      border-radius: var(--rounded);
+      background-color: var(--background);
+    }
+
+    .search-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-xs);
+      border-bottom: 2px solid var(--outline);
+      padding-bottom: var(--space-sm);
+    }
+
+    .search-tab {
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      border: var(--ink-border);
+      border-radius: var(--rounded);
+      background-color: var(--surface-container-low);
+      font-weight: 700;
+      font-size: var(--label-size);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+    }
+
+    .search-tab.active {
+      background-color: var(--primary-container);
+      color: var(--on-primary-container);
+      box-shadow: 2px 2px 0 var(--primary);
+    }
+
+    /* Feedback Banners */
+    .feedback-box {
+      padding: var(--space-sm) var(--space-md);
+      border: var(--ink-border);
+      border-radius: var(--rounded);
+      font-size: var(--label-size);
+      font-weight: 700;
+    }
+    .feedback-box.ok {
+      background-color: var(--positive-surface);
+      color: var(--positive);
+    }
+    .feedback-box.err {
+      background-color: var(--error-surface);
+      color: var(--error);
+    }
+    .feedback-box.info {
+      background-color: var(--surface-container-high);
+      color: var(--on-surface);
+    }
+
+    /* Stage 2: Keyword Scenarios & Builder */
+    .scenario-tabs {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: var(--space-sm);
+    }
+
+    .scenario-tab {
+      min-height: 44px;
+      padding: var(--space-sm);
+      border: var(--ink-border);
+      border-radius: var(--rounded);
+      background-color: var(--surface-container-low);
+      font-weight: 700;
+      font-size: var(--label-size);
+      cursor: pointer;
+      text-align: left;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+
+    .scenario-tab.active {
+      background-color: var(--primary);
+      color: var(--on-primary);
+      box-shadow: 3px 3px 0 var(--secondary);
+    }
+
+    .scenario-tab.done:not(.active) {
+      background-color: var(--surface-container-high);
+    }
+
+    .sim-result-card {
+      border: var(--ink-border);
+      border-radius: var(--rounded);
+      background-color: var(--background);
+      padding: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+
+    .sim-hit-count {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .token-pool {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+
+    .word-chip {
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      border: var(--ink-border);
+      border-radius: var(--rounded-full);
+      background-color: var(--surface-container-low);
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform var(--dur-micro) var(--ease-out), background-color var(--dur-micro) var(--ease-out);
+    }
+
+    .word-chip.picked {
+      background-color: var(--primary-container);
+      box-shadow: 2px 2px 0 var(--primary);
+      transform: translateY(-1px);
+    }
+
+    /* Stage 3: Filter Controls & Result Cards */
+    .filter-toolbar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr));
+      gap: var(--space-md);
+      align-items: end;
+      background-color: var(--surface-container);
+      border: var(--ink-border);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+    }
+
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+
+    .field-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--on-surface);
+    }
+
+    .riso-select {
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-xl) var(--space-xs) var(--space-sm);
+      border: var(--ink-border);
+      border-radius: var(--rounded);
+      background-color: var(--surface-container-low);
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .result-feed {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+
+    .serp-item {
+      background-color: var(--surface-container-low);
+      border: var(--ink-border);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-md);
+    }
+
+    .serp-item.dimmed {
+      opacity: 0.42;
+      border-style: dashed;
+    }
+
+    .serp-crumb {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+    }
+
+    .serp-title {
+      font-weight: 800;
+      color: var(--primary);
+      margin: var(--space-xs) 0;
+    }
+
+    .media-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+
+    .media-card {
+      background-color: var(--surface-container-low);
+      border: var(--ink-border);
+      border-radius: var(--rounded);
+      padding: var(--space-sm);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+
+    .media-card.picked-ok {
+      background-color: var(--positive-surface);
+      box-shadow: 3px 3px 0 var(--positive);
+    }
+
+    .media-card.picked-bad {
+      background-color: var(--error-surface);
+      box-shadow: 3px 3px 0 var(--error);
+    }
+
+    .media-card.filtered-out {
+      opacity: 0.35;
+    }
+
+    .art-frame {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      border: var(--ink-border);
+      border-radius: var(--rounded);
+      overflow: hidden;
+      background-color: var(--background);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Stage 4: Reverse Image Search */
+    .step-sequence {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: var(--space-sm);
+    }
+
+    .step-btn {
+      min-height: 54px;
+      padding: var(--space-sm);
+      border: var(--ink-border);
+      border-radius: var(--rounded);
+      background-color: var(--surface-container-low);
+      font-weight: 700;
+      font-size: var(--label-size);
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-xs);
+      text-align: center;
+    }
+
+    .step-btn.step-done {
+      background-color: var(--primary-container);
+      box-shadow: 2px 2px 0 var(--primary);
+    }
+
+    .lens-viewport {
+      background-color: var(--surface-container);
+      border: var(--ink-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md);
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+      gap: var(--space-md);
+      align-items: center;
+    }
+
+    /* Stage 5: Verification & Citation Assembly */
+    .quiz-stack {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+
+    .ethical-case {
+      background-color: var(--surface-container-low);
+      border: var(--ink-border);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+
+    .citation-preview {
+      background-color: var(--background);
+      border: var(--ink-border);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      font-family: var(--font-label);
+      font-size: var(--body-size);
+      min-height: 64px;
+    }
+
+    /* Victory Banner & Footer */
+    .victory-panel {
+      background-color: var(--surface-container-high);
+      border: var(--ink-border);
+      border-radius: var(--rounded-lg);
+      box-shadow: var(--offset-pink);
+      padding: var(--space-xl);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+
+    .sources-footer {
+      border-top: 2px solid var(--outline);
+      padding-top: var(--space-lg);
+      padding-bottom: var(--space-2xl);
+      color: var(--on-surface-variant);
+      font-size: var(--label-size);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+
+    /* Container Queries */
+    @container (max-width: 440px) {
+      .serp-item {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 860px) {
+      .masthead,
+      .stage-grid-asymmetric,
+      .lens-viewport {
+        grid-template-columns: 1fr;
+      }
+      .scenario-tabs {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .step-sequence {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 640px) {
+      .page-grid {
+        padding: var(--space-md);
+        gap: var(--space-lg);
+      }
+      .stamp-rack {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        gap: var(--space-xs);
+      }
+      .scenario-tabs,
+      .step-sequence {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-grid">
+    <!-- MASTHEAD -->
+    <header class="masthead">
+      <div class="masthead-lead">
+        <div class="masthead-meta">
+          <span class="stamp">LIBRARY QUEST // 01–05</span>
+          <span class="stamp stamp-yellow stamp-zh">圖書館數位素養闖關營</span>
+        </div>
+        <h1 class="misregister display-title">從找得到變成找得準</h1>
+        <p class="subhead">培養資訊檢索與數位素養的五道闖關試煉</p>
+        <p class="prose-narrow">
+          在圖書館與網路世界裡，能輸入文字按下搜尋只是起點；真正的檢索高手懂得先看懂<span class="highlight-flood">分類秩序與搜尋引擎類型</span>，再鍛造空格分隔的關鍵字鑰匙，運用時空與使用權限過濾雜訊，靠以圖找圖破解無名影像，並在引用前完成查證與授權標註。
+        </p>
+      </div>
+
+      <!-- PASSBOOK / PROGRESS TRACKER -->
+      <aside class="ink-block-yellow passbook" aria-label="闖關集章護照">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:var(--space-sm);">
+          <h2 class="subhead">玩家闖關集章護照</h2>
+          <span class="stamp stamp-zh" id="quest-rank-badge">見習讀者</span>
+        </div>
+        <div class="passbook-metrics">
+          <div class="metric-tile">
+            <span class="metric-label">已獲印章 STAMPS</span>
+            <span class="metric-value" id="metric-stamps">0 / 5</span>
+          </div>
+          <div class="metric-tile">
+            <span class="metric-label">素養積分 SCORE</span>
+            <span class="metric-value" id="metric-score">0 / 100</span>
+          </div>
+        </div>
+        <div class="stamp-rack" role="navigation" aria-label="關卡快速跳轉">
+          <a href="#stage-1" class="stamp-slot" id="slot-1">
+            <span>01</span>
+            <span id="slot-status-1">未解鎖</span>
+          </a>
+          <a href="#stage-2" class="stamp-slot" id="slot-2">
+            <span>02</span>
+            <span id="slot-status-2">未解鎖</span>
+          </a>
+          <a href="#stage-3" class="stamp-slot" id="slot-3">
+            <span>03</span>
+            <span id="slot-status-3">未解鎖</span>
+          </a>
+          <a href="#stage-4" class="stamp-slot" id="slot-4">
+            <span>04</span>
+            <span id="slot-status-4">未解鎖</span>
+          </a>
+          <a href="#stage-5" class="stamp-slot" id="slot-5">
+            <span>05</span>
+            <span id="slot-status-5">未解鎖</span>
+          </a>
+        </div>
+        <div class="passbook-actions">
+          <button type="button" class="btn btn-secondary btn-sm" id="btn-export" onclick="exportCertificate()">
+            <i data-lucide="download" aria-hidden="true"></i>
+            匯出成績單
+          </button>
+          <button type="button" class="btn btn-ghost btn-sm" id="btn-reset" onclick="handleReset(this)">
+            <i data-lucide="rotate-ccw" aria-hidden="true"></i>
+            重置進度
+          </button>
+        </div>
+        <div id="passbook-msg" class="kicker-magenta" aria-live="polite"></div>
+      </aside>
+    </header>
+
+    <!-- STAGE 1 -->
+    <section id="stage-1" class="stage-section" aria-labelledby="stage-1-title">
+      <div class="stage-header">
+        <div class="stage-header-main">
+          <span class="stamp stamp-zh" id="badge-stage-1">STAGE 01 // 找對起點</span>
+          <h2 id="stage-1-title" class="misregister stage-title">第一關：找對起點——《分類秩序與搜捕達人》</h2>
+          <p class="prose-narrow">
+            找資料的第一步，是先選對「工具」與「類目」。走進圖書館，書架依照《中文圖書分類法》十大類整齊排架；打開網路，搜尋引擎這位「網路搜捕手」則提供不同資訊分頁幫你捕抓目標。
+          </p>
+        </div>
+      </div>
+
+      <!-- Stage 1 Hint Box -->
+      <div class="clue-box">
+        <div class="clue-header">
+          <p class="clue-title">
+            <i data-lucide="lightbulb" aria-hidden="true"></i>
+            遊戲提示詞：分類口訣與搜捕類型密碼
+          </p>
+          <button type="button" class="btn btn-ghost btn-sm" aria-expanded="true" aria-controls="clue-1-body" onclick="toggleClue('clue-1-body', this)">
+            收合提示詞
+          </button>
+        </div>
+        <div id="clue-1-body" class="clue-body">
+          <div class="clue-item">
+            <strong>線索 1｜中文圖書分類法十大類口訣</strong>
+            0呀0林林總總是總類；1呀1一思一想是哲學；2呀2神佛信仰是宗教；3呀3數學自然真科學；4呀4發明創造是應用；5呀5我交朋友是社會；<span class="highlight-flood">6呀6六朝古都在中國、7呀7七大奇景世界遊（6-7 史地類）</span>；8呀8才高八斗是文學；9呀9音樂藝術最長久。
+          </div>
+          <div class="clue-item">
+            <strong>線索 2｜網路搜捕手與分頁切換</strong>
+            常見搜尋引擎包含 Google、Yahoo、Bing，能依需求切換「全部（網站）、圖片、影片、新聞、地圖」五種資訊類型；想直達搜尋結果第一名網站可點「好手氣」。
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Reference Strip for CCL -->
+      <div class="ccl-strip" aria-label="中文圖書分類法十大類速查">
+        <div class="ccl-chip"><span class="ccl-code">000 總類</span>圖書館學、百科全書、特藏</div>
+        <div class="ccl-chip"><span class="ccl-code">100–200</span>哲學思想、心理、神佛宗教</div>
+        <div class="ccl-chip"><span class="ccl-code">300–400</span>數學自然科學、應用工藝</div>
+        <div class="ccl-chip"><span class="ccl-code">500 社會科學</span>教育、風俗傳說、政經法</div>
+        <div class="ccl-chip featured"><span class="ccl-code">600–700 史地類</span>6 中國史地 · 7 世界史地</div>
+        <div class="ccl-chip"><span class="ccl-code">800–900</span>語言文學故事、音樂藝術</div>
+      </div>
+
+      <div class="stage-grid-asymmetric">
+        <!-- Task 1A: Book Classification Match -->
+        <div class="ink-block task-panel">
+          <h3 class="subhead">任務 1A：幫讀者將圖書歸入正確分類書架（3 題）</h3>
+          <p class="kicker-magenta">依書名與主題判斷大類號，體驗「即類求書」的圖書館秩序。</p>
+          <div id="stage1a-list" class="book-task-list"></div>
+          <div id="stage1a-feedback" class="feedback-box info">請點擊每本書對應的分類號完成歸架挑戰。</div>
+        </div>
+
+        <!-- Task 1B: Search Engine & Info Type Switcher -->
+        <div class="ink-block-blue task-panel">
+          <h3 class="subhead">任務 1B：網路搜捕手控制台（3 題）</h3>
+          <p class="kicker-magenta">切換搜尋引擎與「全部／圖片／影片／新聞／地圖」類型完成指派任務。</p>
+          <div class="search-sim">
+            <div class="field-group">
+              <label for="s1-engine-select" class="field-label">1. 選擇搜尋引擎（網路搜捕手）</label>
+              <select id="s1-engine-select" class="riso-select" onchange="selectS1Engine(this.value)">
+                <option value="Google">Google 搜尋引擎</option>
+                <option value="Yahoo">Yahoo 奇摩搜尋</option>
+                <option value="Bing">Bing 搜尋引擎</option>
+              </select>
+            </div>
+            <div>
+              <span class="field-label">2. 點選切換搜尋資訊類型分頁</span>
+              <div class="search-tabs" id="s1-type-tabs" style="margin-top: var(--space-xs);">
+                <button type="button" class="search-tab active" data-type="全部" onclick="selectS1Tab('全部')">全部</button>
+                <button type="button" class="search-tab" data-type="圖片" onclick="selectS1Tab('圖片')">圖片</button>
+                <button type="button" class="search-tab" data-type="影片" onclick="selectS1Tab('影片')">影片</button>
+                <button type="button" class="search-tab" data-type="新聞" onclick="selectS1Tab('新聞')">新聞</button>
+                <button type="button" class="search-tab" data-type="地圖" onclick="selectS1Tab('地圖')">地圖</button>
+              </div>
+            </div>
+            <div id="s1b-missions" class="book-task-list"></div>
+            <div id="stage1b-feedback" class="feedback-box info">先點擊上方「資訊類型分頁」，再點擊下方對應情境的「套用目前分頁」按鈕！</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STAGE 2 -->
+    <section id="stage-2" class="stage-section" aria-labelledby="stage-2-title">
+      <div class="stage-header">
+        <div class="stage-header-main">
+          <span class="stamp stamp-zh" id="badge-stage-2">STAGE 02 // 鑰匙密碼</span>
+          <h2 id="stage-2-title" class="misregister stage-title">第二關：鑰匙密碼——《關鍵字精準配對戰》</h2>
+          <p class="prose-narrow">
+            關鍵字就像開啟資訊大門的鑰匙。只給一個大詞會淹沒在百萬筆雜訊裡；把長問句濃縮成短語、用<span class="highlight-flood">空格分隔多個關鍵字</span>，並善用同義詞替換，就能把雜亂資料精準收斂。
+          </p>
+        </div>
+      </div>
+
+      <!-- Stage 2 Hint Box -->
+      <div class="clue-box">
+        <div class="clue-header">
+          <p class="clue-title">
+            <i data-lucide="key-round" aria-hidden="true"></i>
+            遊戲提示詞：四大鑰匙鍛造法
+          </p>
+          <button type="button" class="btn btn-ghost btn-sm" aria-expanded="true" aria-controls="clue-2-body" onclick="toggleClue('clue-2-body', this)">
+            收合提示詞
+          </button>
+        </div>
+        <div id="clue-2-body" class="clue-body">
+          <div class="clue-item">
+            <strong>線索 1｜單一關鍵字 vs 空格分隔多關鍵字</strong>
+            輸入「淡水」會出現美食、交通與新聞；輸入「淡水 古蹟」（兩個字詞中間空一格），結果數量明顯縮小且更精準！
+          </div>
+          <div class="clue-item">
+            <strong>線索 2｜長句濃縮＆同義詞消歧</strong>
+            別輸入整句聊天問話！去除口語贅字濃縮成短語；遇重複地名（如「公館」在台北、苗栗都有）要補上「台北公館」或「捷運公館」；需求明確時改用具體同義詞（如「慢跑鞋」）。
+          </div>
+        </div>
+      </div>
+
+      <!-- Task 2A: Four Life Scenarios -->
+      <div class="ink-block-yellow task-panel">
+        <h3 class="subhead">任務 2A：四大生活情境關鍵字精準配對</h3>
+        <p class="kicker-magenta">切換四個生活情境，比較不同精準度的關鍵字如何影響搜尋結果！</p>
+        <div class="scenario-tabs" id="s2-scenario-tabs" role="tablist" aria-label="生活情境切換"></div>
+        <div id="s2-scenario-stage" class="recessed-panel"></div>
+      </div>
+
+      <!-- Task 2B: Long Sentence Condenser -->
+      <div class="ink-block task-panel">
+        <h3 class="subhead">任務 2B：長句濃縮與詞彙組裝台</h3>
+        <p class="prose-narrow">
+          一位同學在搜尋欄打了一長串話：「<em>我今天早上出門上學時看到一隻好可憐的流浪貓好像受傷了請問我到底該打給哪一個動物協會求救呢</em>」，結果搜不到重點。請從下方拆解出的詞彙卡片中，選出 <strong>3 個最關鍵的核心字詞</strong>（中間自動以空格分隔）：
+        </p>
+        <div class="token-pool" id="s2-word-pool"></div>
+        <div class="search-bar-mock">
+          <i data-lucide="search" aria-hidden="true"></i>
+          <span class="field-label">組裝後的關鍵字指令：</span>
+          <strong id="s2-assembled-query">（尚未選取詞彙）</strong>
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:var(--space-sm); align-items:center;">
+          <button type="button" class="btn btn-primary btn-sm" onclick="verifyS2Condense()">送出精準檢索測試</button>
+          <button type="button" class="btn btn-ghost btn-sm" onclick="clearS2Words()">清空重選</button>
+        </div>
+        <div id="stage2b-feedback" class="feedback-box info">提示：保留「對象 + 狀況 + 處理單位」三個核心短詞即可。</div>
+      </div>
+    </section>
+
+    <!-- STAGE 3 -->
+    <section id="stage-3" class="stage-section" aria-labelledby="stage-3-title">
+      <div class="stage-header">
+        <div class="stage-header-main">
+          <span class="stamp stamp-zh" id="badge-stage-3">STAGE 03 // 時空過濾器</span>
+          <h2 id="stage-3-title" class="misregister stage-title">第三關：時空過濾器——《最新情報與合法素材獵人》</h2>
+          <p class="prose-narrow">
+            光有好關鍵字還不夠——報告需要「本週最新活動」不能撈到五年前的舊文章，做簡報挑圖片也不能拿有版權限制的照片。打開搜尋引擎的<span class="highlight-flood">「工具」篩選列</span>，把時空與授權一次鎖定！
+          </p>
+        </div>
+      </div>
+
+      <!-- Stage 3 Hint Box -->
+      <div class="clue-box">
+        <div class="clue-header">
+          <p class="clue-title">
+            <i data-lucide="sliders-horizontal" aria-hidden="true"></i>
+            遊戲提示詞：搜尋「工具」兩大過濾密碼
+          </p>
+          <button type="button" class="btn btn-ghost btn-sm" aria-expanded="true" aria-controls="clue-3-body" onclick="toggleClue('clue-3-body', this)">
+            收合提示詞
+          </button>
+        </div>
+        <div id="clue-3-body" class="clue-body">
+          <div class="clue-item">
+            <strong>線索 1｜網頁情報過濾三條件</strong>
+            搜尋「淡水古蹟」最新活動時，點開【工具】，將條件依序設定為：國家／地區「台灣」、語言「中文」、時間「過去 1 週」。
+          </div>
+          <div class="clue-item">
+            <strong>線索 2｜圖片素材合法授權過濾</strong>
+            切換到圖片搜尋後點開【工具】→【使用權限】，選擇「標示為允許再利用」，才能安心下載並附註來源放進課堂報告！
+          </div>
+        </div>
+      </div>
+
+      <!-- Task 3A: Time & Region Filter -->
+      <div class="ink-block-blue task-panel">
+        <h3 class="subhead">任務 3A：運用「工具」找出本週最新台灣淡水古蹟活動</h3>
+        <div class="filter-toolbar">
+          <div class="field-group">
+            <label for="s3-region" class="field-label">國家／地區</label>
+            <select id="s3-region" class="riso-select" onchange="updateS3AFilters()">
+              <option value="all">不限國家／地區</option>
+              <option value="tw">台灣</option>
+              <option value="global">海外／其他地區</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label for="s3-lang" class="field-label">語言</label>
+            <select id="s3-lang" class="riso-select" onchange="updateS3AFilters()">
+              <option value="all">不限語言</option>
+              <option value="zh">所有中文網頁</option>
+              <option value="en">英文網頁</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label for="s3-time" class="field-label">時間</label>
+            <select id="s3-time" class="riso-select" onchange="updateS3AFilters()">
+              <option value="all">不限時間</option>
+              <option value="week">過去 1 週</option>
+              <option value="year">過去 1 年</option>
+            </select>
+          </div>
+        </div>
+        <div id="s3a-results" class="result-feed card-wrapper"></div>
+        <div id="stage3a-feedback" class="feedback-box info">請先將上方三個工具下拉選單設定正確，再點選符合「本週最新活動」的正確結果！</div>
+      </div>
+
+      <!-- Task 3B: Image Usage Rights Filter -->
+      <div class="ink-block task-panel">
+        <h3 class="subhead">任務 3B：圖片搜尋使用權限篩選（挑選 2 張合法素材）</h3>
+        <div class="filter-toolbar">
+          <div class="field-group">
+            <label for="s3-license" class="field-label">圖片工具 → 使用權限</label>
+            <select id="s3-license" class="riso-select" onchange="updateS3BLicense()">
+              <option value="all">未按權限篩選（顯示全部圖片）</option>
+              <option value="reuse">標示為允許再利用</option>
+              <option value="restricted">版權所有／未授權轉載</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <span class="field-label">目前挑選進度</span>
+            <strong id="s3b-count-label">已選 0 / 2 張合法圖片</strong>
+          </div>
+        </div>
+        <div id="s3b-gallery" class="media-grid"></div>
+        <div id="stage3b-feedback" class="feedback-box info">先使用【使用權限】過濾器選出「標示為允許再利用」的圖片，再挑出 2 張放入報告素材籃。</div>
+      </div>
+    </section>
+
+    <!-- STAGE 4 -->
+    <section id="stage-4" class="stage-section" aria-labelledby="stage-4-title">
+      <div class="stage-header">
+        <div class="stage-header-main">
+          <span class="stamp stamp-zh" id="badge-stage-4">STAGE 04 // 神探之眼</span>
+          <h2 id="stage-4-title" class="misregister stage-title">第四關：神探之眼——《無名照片以圖找圖》</h2>
+          <p class="prose-narrow">
+            手上有張照片卻完全不知道建築物名稱或鳥類品種，連關鍵字都打不出來怎麼辦？用圖片本身當成線索，啟動<span class="highlight-flood">以圖找圖</span>的視覺比對四步驟！
+          </p>
+        </div>
+      </div>
+
+      <!-- Stage 4 Hint Box -->
+      <div class="clue-box">
+        <div class="clue-header">
+          <p class="clue-title">
+            <i data-lucide="camera" aria-hidden="true"></i>
+            遊戲提示詞：以圖找圖四步驟 SOP
+          </p>
+          <button type="button" class="btn btn-ghost btn-sm" aria-expanded="true" aria-controls="clue-4-body" onclick="toggleClue('clue-4-body', this)">
+            收合提示詞
+          </button>
+        </div>
+        <div id="clue-4-body" class="clue-body">
+          <div class="clue-item">
+            <strong>線索 1｜以圖找圖標準操作順序</strong>
+            步驟 1：在 Google 首頁按【圖片】 → 步驟 2：按下【相機圖示】 → 步驟 3：點選【選擇檔案】 → 步驟 4：完成【上傳圖片】進行比對。
+          </div>
+          <div class="clue-item">
+            <strong>線索 2｜視覺特徵比對線索</strong>
+            紅磚方堡與半圓拱廊是淡水百年荷西時期遺構；鳥類案件則觀察亮藍色羽背、黑色頭胸與紅喙長尾特徵。
+          </div>
+        </div>
+      </div>
+
+      <div class="ink-block-yellow task-panel">
+        <h3 class="subhead">任務 4A：依正確順序啟動「以圖找圖」掃描儀</h3>
+        <p class="kicker-magenta">請依序點擊以下四個操作按鈕（目前打亂順序排列），推進下方模擬掃描視窗：</p>
+        <div class="step-sequence" id="s4-step-buttons"></div>
+        <div id="s4-step-feedback" class="feedback-box info">請點擊第 1 步的操作按鈕開始！</div>
+
+        <!-- Visual Lens Viewport -->
+        <div class="lens-viewport">
+          <div>
+            <span class="stamp stamp-zh" style="margin-bottom: var(--space-sm);">待辨識無名檔案：MYSTERY_01.SVG</span>
+            <div class="art-frame" style="background-color: var(--surface-container-low);">
+              <!-- Stylized Red-Brick Fort San Domingo Illustration -->
+              <svg viewBox="0 0 320 200" width="100%" height="100%" aria-hidden="true">
+                <rect width="320" height="200" fill="var(--background)"/>
+                <rect x="0" y="152" width="320" height="48" fill="var(--surface-container)"/>
+                <!-- Main Red Brick Fort -->
+                <rect x="65" y="48" width="190" height="104" fill="var(--data-4)" stroke="var(--outline)" stroke-width="3"/>
+                <!-- Parapet / Roof Battlements -->
+                <rect x="58" y="36" width="204" height="14" fill="var(--on-surface)" stroke="var(--outline)" stroke-width="2"/>
+                <rect x="65" y="24" width="22" height="12" fill="var(--data-4)" stroke="var(--outline)" stroke-width="2"/>
+                <rect x="115" y="24" width="22" height="12" fill="var(--data-4)" stroke="var(--outline)" stroke-width="2"/>
+                <rect x="165" y="24" width="22" height="12" fill="var(--data-4)" stroke="var(--outline)" stroke-width="2"/>
+                <rect x="215" y="24" width="22" height="12" fill="var(--data-4)" stroke="var(--outline)" stroke-width="2"/>
+                <!-- Arch Veranda -->
+                <path d="M90 152 V98 A22 22 0 0 1 134 98 V152 Z" fill="var(--surface-container-high)" stroke="var(--outline)" stroke-width="3"/>
+                <path d="M142 152 V98 A22 22 0 0 1 186 98 V152 Z" fill="var(--surface-container-high)" stroke="var(--outline)" stroke-width="3"/>
+                <path d="M194 152 V98 A22 22 0 0 1 238 98 V152 Z" fill="var(--surface-container-high)" stroke="var(--outline)" stroke-width="3"/>
+                <!-- Flagpole -->
+                <line x1="275" y1="22" x2="275" y2="152" stroke="var(--outline)" stroke-width="3"/>
+                <polygon points="275,24 306,33 275,42" fill="var(--secondary)" stroke="var(--outline)" stroke-width="2"/>
+              </svg>
+            </div>
+          </div>
+          <div class="task-panel" id="s4-scanner-status">
+            <div class="recessed-panel">
+              <span class="field-label">模擬視窗狀態</span>
+              <p id="s4-viewport-text" style="margin: var(--space-xs) 0 0;">等待玩家開啟【圖片】搜尋模式……</p>
+            </div>
+            <div id="s4-recognition-area" hidden class="task-panel">
+              <div class="book-card">
+                <strong>案件一：請問這棟紅磚建築物位於哪一處古蹟？</strong>
+                <div class="choice-row" id="s4-case1-choices"></div>
+              </div>
+              <div class="book-card">
+                <div style="display:flex; gap:var(--space-md); align-items:center; flex-wrap:wrap;">
+                  <div style="width:120px; flex-shrink:0;" class="art-frame">
+                    <!-- Stylized Taiwan Blue Magpie Illustration -->
+                    <svg viewBox="0 0 160 110" width="100%" height="100%" aria-hidden="true">
+                      <rect width="160" height="110" fill="var(--background)"/>
+                      <!-- Branch -->
+                      <line x1="15" y1="86" x2="145" y2="72" stroke="var(--outline)" stroke-width="4" stroke-linecap="round"/>
+                      <!-- Long Tail -->
+                      <polygon points="62,62 14,96 22,102 72,68" fill="var(--primary)" stroke="var(--outline)" stroke-width="2"/>
+                      <circle cx="19" cy="97" r="3" fill="var(--surface-container-low)"/>
+                      <!-- Blue Body -->
+                      <ellipse cx="86" cy="56" rx="28" ry="17" transform="rotate(-12 86 56)" fill="var(--primary)" stroke="var(--outline)" stroke-width="2.5"/>
+                      <!-- Black Head -->
+                      <circle cx="110" cy="38" r="13" fill="var(--on-surface)" stroke="var(--outline)" stroke-width="2.5"/>
+                      <!-- Eye & Red Beak -->
+                      <circle cx="114" cy="36" r="2.5" fill="var(--primary-container)"/>
+                      <polygon points="122,35 137,39 122,43" fill="var(--error)" stroke="var(--outline)" stroke-width="1.5"/>
+                    </svg>
+                  </div>
+                  <div style="flex:1; min-width:180px;">
+                    <strong>案件二（延伸挑戰）：用圖找圖，這是哪一種鳥？</strong>
+                    <div class="choice-row" id="s4-case2-choices" style="margin-top:var(--space-sm);"></div>
+                  </div>
+                </div>
+              </div>
+              <div id="stage4b-feedback" class="feedback-box info">請比對兩張影像的視覺特徵並選出正確答案！</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STAGE 5 -->
+    <section id="stage-5" class="stage-section" aria-labelledby="stage-5-title">
+      <div class="stage-header">
+        <div class="stage-header-main">
+          <span class="stamp stamp-zh" id="badge-stage-5">STAGE 05 // 終極守門員</span>
+          <h2 id="stage-5-title" class="misregister stage-title">第五關：終極守門員——《查證與版權標註試煉》</h2>
+          <p class="prose-narrow">
+            找到資料並不是終點！在網路搜尋到的資訊只能作為參考，你必須先<span class="highlight-flood">查證資料正確性</span>、嚴守不侵權紅線，並在引用合法素材時完整標註資料來源。
+          </p>
+        </div>
+      </div>
+
+      <!-- Stage 5 Hint Box -->
+      <div class="clue-box">
+        <div class="clue-header">
+          <p class="clue-title">
+            <i data-lucide="shield-check" aria-hidden="true"></i>
+            遊戲提示詞：數位素養查證與標註三守則
+          </p>
+          <button type="button" class="btn btn-ghost btn-sm" aria-expanded="true" aria-controls="clue-5-body" onclick="toggleClue('clue-5-body', this)">
+            收合提示詞
+          </button>
+        </div>
+        <div id="clue-5-body" class="clue-body">
+          <div class="clue-item">
+            <strong>線索 1｜查證資料真實性</strong>
+            網路資料只能當參考！需核對具名作者、權威機構（如政府文化局、國家或市立圖書館）與其他獨立文獻交叉比對。
+          </div>
+          <div class="clue-item">
+            <strong>線索 2｜侵權紅線與來源標註</strong>
+            絕對不能未經授權「散布、複製、改作、販賣」！引用有授權的資料時，要標明：作者／提供單位、題名、授權狀態與資料來源處。
+          </div>
+        </div>
+      </div>
+
+      <div class="stage-grid-asymmetric">
+        <!-- Task 5A: Verification & Copyright Red/Green Light -->
+        <div class="ink-block task-panel">
+          <h3 class="subhead">試煉 5A：數位素養紅綠燈（4 題）</h3>
+          <p class="kicker-magenta">判斷以下同學的資料使用行為，是「合規通行」還是「踩到未查證／侵權紅線」？</p>
+          <div id="s5a-list" class="quiz-stack"></div>
+          <div id="stage5a-feedback" class="feedback-box info">請完成 4 題情境判斷。</div>
+        </div>
+
+        <!-- Task 5B: Citation Assembly Workshop -->
+        <div class="ink-block-blue task-panel">
+          <h3 class="subhead">試煉 5B：資料來源與版權標註組裝工坊</h3>
+          <p class="prose-narrow">
+            你打算在「淡水古蹟校外教學報告」引用第三關找到的合法授權影像。請從下方挑出 <strong>4 個正確的引註欄位積木</strong>，組裝成完整規範的圖片來源標註（剔除不負責任的錯誤寫法）：
+          </p>
+          <div class="token-pool" id="s5-citation-pool"></div>
+          <div class="citation-preview" id="s5-citation-preview">
+            （點選上方積木，在此處組裝完整資料來源標註）
+          </div>
+          <div style="display:flex; flex-wrap:wrap; gap:var(--space-sm);">
+            <button type="button" class="btn btn-primary btn-sm" onclick="verifyS5Citation()">送出終極審核</button>
+            <button type="button" class="btn btn-ghost btn-sm" onclick="clearS5Citation()">重選積木</button>
+          </div>
+          <div id="stage5b-feedback" class="feedback-box info">黃金公式：題名 ＋ 提供單位／作者 ＋ 授權標示 ＋ 出處來源。</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VICTORY PANEL (Reveals dynamically on completion or shows live status) -->
+    <section id="victory-section" class="victory-panel" aria-live="polite">
+      <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:var(--space-md);">
+        <div>
+          <span class="stamp stamp-zh" id="victory-stamp">終極通關狀態</span>
+          <h2 class="misregister stage-title" style="margin-top:var(--space-sm);" id="victory-headline">五道關卡挑戰進行中</h2>
+        </div>
+        <button type="button" class="btn btn-secondary" onclick="exportCertificate()">
+          <i data-lucide="award" aria-hidden="true"></i>
+          下載學習通關證書 (.txt)
+        </button>
+      </div>
+      <p id="victory-desc" class="prose-narrow">
+        完成上述 5 關實戰演練後，你的圖書館資訊檢索與數位素養集章護照將會全數點亮，並升級為「圖書館檢索大宗師」！
+      </p>
+    </section>
+
+    <!-- SOURCES FOOTER -->
+    <footer class="sources-footer">
+      <strong>教材與參考資料來源（Plain-Text Attribution）</strong>
+      <span>1. 圖書資源利用與資訊檢索課程簡報：《L2-2-1 圖書資源》、《L2-2-2 善用基本的資訊檢索技能》（含搜尋引擎、關鍵字情境、工具篩選、以圖找圖與資料查證授權規範）。</span>
+      <span>2. 輔仁大學圖書資訊學系曾品方教授講義：《主題分析 W4–W5 中文圖書分類法原理》、《W6 作者號與索書號取號原則》。</span>
+      <span>3. 國家圖書館編印：《中文圖書分類法（2007年版）》、《兒童文學相關分類表》。</span>
+    </footer>
+  </div>
+
+  <api-shim></api-shim>
+  <script>
+    /* ============================================================
+       GAME DATA (All grounded in provided sources, backtick strings)
+       ============================================================ */
+    var S1A_BOOKS = [
+      {
+        id: `b1`,
+        title: `《淡水古蹟建築與臺灣地方志》`,
+        hint: `臺灣地理歷史與地方史蹟研究`,
+        options: [`300 科學類`, `500 社會科學類`, `600-700 史地類`, `800 語言文學類`],
+        answer: `600-700 史地類`,
+        callExample: `索書號示例：673.2（臺灣地方志）／口訣：6呀6 六朝古都在中國、7呀7 七大奇景世界遊`
+      },
+      {
+        id: `b2`,
+        title: `《自然課的星座科學故事集》`,
+        hint: `依分類修訂原則，兒童科學故事不再入兒童文學，應歸入科學總論類`,
+        options: [`000 總類`, `300 科學類`, `600-700 史地類`, `900 藝術類`],
+        answer: `300 科學類`,
+        callExample: `索書號示例：307.9（科學故事）／口訣：3呀3 數學自然真科學`
+      },
+      {
+        id: `b3`,
+        title: `《中文圖書分類與編目實務導論》`,
+        hint: `圖書資訊學與目錄學專業著作`,
+        options: [`000 總類`, `100 哲學類`, `400 應用科學類`, `800 語言文學類`],
+        answer: `000 總類`,
+        callExample: `索書號示例：023.31（中文圖書分類）／口訣：0呀0 林林總總是總類`
+      }
+    ];
+
+    var S1B_MISSIONS = [
+      {
+        id: `m1`,
+        prompt: `任務一：想知道「如何搭捷運並步行到淡水紅毛城」的路線與位置方位`,
+        expectedType: `地圖`,
+        explain: `切換到【地圖】類型，可立即查看交通動線、地標位置與步行時間。`
+      },
+      {
+        id: `m2`,
+        prompt: `任務二：想看「本週剛公布的圖書館 AR 主題書展最新媒體報導」`,
+        expectedType: `新聞`,
+        explain: `切換到【新聞】類型，能篩選出各大新聞媒體發布的即時消息。`
+      },
+      {
+        id: `m3`,
+        prompt: `任務三：想蒐集「淡水紅毛城磚造建築外觀寫真照片」放入簡報`,
+        expectedType: `圖片`,
+        explain: `切換到【圖片】類型，能直接瀏覽視覺圖庫並進一步搭配授權篩選。`
+      }
+    ];
+
+    var S2_SCENARIOS = [
+      {
+        id: `sc1`,
+        tabTitle: `情境 1：受傷流浪貓`,
+        question: `在路上看到受傷的流浪貓，想立刻查詢救援處理方法與聯絡單位，該用哪組關鍵字鑰匙？`,
+        options: [
+          {
+            label: `貓`,
+            hits: `約 286,000,000 筆`,
+            preview: `混雜貓咪品種百科、貓咪迷因影片、寵物飼料廣告與貓咖啡廳。`,
+            isBest: false,
+            reason: `單一關鍵字太寬泛，找不到緊急救援單位。`
+          },
+          {
+            label: `流浪貓`,
+            hits: `約 12,400,000 筆`,
+            preview: `出現流浪貓攝影集、認養故事、流浪貓絕育討論區，仍不夠聚焦於受傷救援。`,
+            isBest: false,
+            reason: `有縮小範圍，但還缺少「求救對象」的空格組合詞。`
+          },
+          {
+            label: `流浪貓 受傷 動物協會`,
+            hits: `約 184,000 筆（精準命中）`,
+            preview: `首頁直接出現「各縣市動物保護防疫所救援專線」、「受傷浪貓緊急送醫指引」。`,
+            isBest: true,
+            reason: `精準！用空格分隔「對象 + 狀況 + 救援機構」多個關鍵字，立刻找到解法。`
+          }
+        ]
+      },
+      {
+        id: `sc2`,
+        tabTitle: `情境 2：跑步用鞋子`,
+        question: `想買一雙「適合跑步的鞋子」，哪一個同義詞彙最精準，能幫你過濾掉皮鞋與拖鞋？`,
+        options: [
+          {
+            label: `鞋子`,
+            hits: `約 315,000,000 筆`,
+            preview: `包含高跟鞋、皮鞋、拖鞋、雨鞋與各大鞋業品牌首頁。`,
+            isBest: false,
+            reason: `範圍過大，無法鎖定跑步功能需求。`
+          },
+          {
+            label: `運動鞋`,
+            hits: `約 48,200,000 筆`,
+            preview: `包含籃球鞋、羽球鞋、滑板鞋與健身房訓練鞋。`,
+            isBest: false,
+            reason: `雖然縮小到運動類別，但還是包含許多非跑步專用鞋款。`
+          },
+          {
+            label: `慢跑鞋`,
+            hits: `約 6,950,000 筆（精準命中）`,
+            preview: `精準顯示避震跑鞋評比、足弓支撐跑步鞋款與選購指南。`,
+            isBest: true,
+            reason: `漂亮！把生活口語「適合跑步的鞋子」替換為專業精準詞「慢跑鞋」。`
+          }
+        ]
+      },
+      {
+        id: `sc3`,
+        tabTitle: `情境 3：分享故事`,
+        question: `要在班會準備一個「有趣的故事」分享給同學聽，哪一組關鍵字最符合閱讀氣氛？`,
+        options: [
+          {
+            label: `故事`,
+            hits: `約 410,000,000 筆`,
+            preview: `混雜鬼故事、悲劇小說、品牌創業故事與歷史演義。`,
+            isBest: false,
+            reason: `太廣泛了，可能出現不符合班會氣氛的沉重或恐怖故事。`
+          },
+          {
+            label: `笑話`,
+            hits: `約 29,000,000 筆`,
+            preview: `多為兩三句的冷笑話或成人諧音梗，缺乏完整故事結構。`,
+            isBest: false,
+            reason: `偏重短笑話，不一定是完整的分享故事。`
+          },
+          {
+            label: `趣味故事`,
+            hits: `約 4,120,000 筆（精準命中）`,
+            preview: `出現「寓言趣味小故事精選」、「適合課堂分享的幽默故事集」。`,
+            isBest: true,
+            reason: `完全命中！直接以「趣味故事」鎖定兼具情節與娛樂性的素材。`
+          }
+        ]
+      },
+      {
+        id: `sc4`,
+        tabTitle: `情境 4：捷運到公館`,
+        question: `台灣有多處重複地名（如台北公館、苗栗公館），你想搭捷運去台北公館站，該怎麼輸入才不會跑錯地方？`,
+        options: [
+          {
+            label: `公館`,
+            hits: `約 54,000,000 筆`,
+            preview: `同時出現苗栗縣公館鄉農會、新竹公館與台北公館商圈資訊。`,
+            isBest: false,
+            reason: `地名重複！沒加限定詞容易迷路或看錯縣市資料。`
+          },
+          {
+            label: `台北公館`,
+            hits: `約 8,300,000 筆`,
+            preview: `已排除苗栗公館，但仍包含餐廳食記與租屋資訊，未必直指乘車出口。`,
+            isBest: false,
+            reason: `有做到地名消歧，但若能補上交通工具詞會更精準。`
+          },
+          {
+            label: `捷運公館 台北`,
+            hits: `約 1,420,000 筆（精準命中）`,
+            preview: `直接顯示台北捷運松山新店線公館站出口資訊、轉乘公車與周邊步行圖。`,
+            isBest: true,
+            reason: `正確！利用「捷運公館」加上地區限定詞，徹底避開同名地點陷阱。`
+          }
+        ]
+      }
+    ];
+
+    var S2B_WORDS = [
+      { id: `w1`, text: `我今天早上`, core: false },
+      { id: `w2`, text: `流浪貓`, core: true },
+      { id: `w3`, text: `好可憐喔`, core: false },
+      { id: `w4`, text: `受傷`, core: true },
+      { id: `w5`, text: `請問到底`, core: false },
+      { id: `w6`, text: `動物協會`, core: true },
+      { id: `w7`, text: `求救呢`, core: false }
+    ];
+
+    var S3A_RESULTS = [
+      {
+        id: `r1`,
+        region: `tw`,
+        lang: `zh`,
+        time: `week`,
+        crumb: `tamsui.ntpc.gov.tw › events › 2026-winter`,
+        title: `【最新活動】2026 年 12 月淡水古蹟博物館「冬日紅磚光影夜遊」報名指南`,
+        snippet: `發布於 3 天前（台灣繁體中文官方公告）— 介紹本週末淡水紅毛城與小白宮夜間導覽場次。`,
+        isTarget: true
+      },
+      {
+        id: `r2`,
+        region: `tw`,
+        lang: `zh`,
+        time: `year`,
+        crumb: `travel-blog.example.com › 2021 › tamsui`,
+        title: `2021 淡水古蹟一日遊老文章回憶錄`,
+        snippet: `發布於 5 年前 — 記錄 2021 年當時的舊展覽與交通票價資訊（已過期）。`,
+        isTarget: false
+      },
+      {
+        id: `r3`,
+        region: `tw`,
+        lang: `en`,
+        time: `week`,
+        crumb: `taiwan-guide.example.com › en › fort-san-domingo`,
+        title: `Fort San Domingo Tamsui Weekend Heritage Walk (English Guide)`,
+        snippet: `Published 4 days ago — English visitor bulletin for international tourists.`,
+        isTarget: false
+      },
+      {
+        id: `r4`,
+        region: `global`,
+        lang: `zh`,
+        time: `week`,
+        crumb: `overseas-forum.example.com › travel › notes`,
+        title: `海外華文旅遊論壇討論串（非台灣在地官方活動）`,
+        snippet: `發布於 5 天前 — 位於海外伺服器之綜合遊記整理，未含本週在地活動。`,
+        isTarget: false
+      }
+    ];
+
+    var S3B_IMAGES = [
+      {
+        id: `img1`,
+        title: `淡水紅毛城紅磚拱廊晨光`,
+        credit: `新北市立圖書館數位典藏`,
+        licenseKey: `reuse`,
+        licenseLabel: `標示為允許再利用（CC BY）`,
+        svgType: `fort`
+      },
+      {
+        id: `img2`,
+        title: `商業圖庫浮水印風景照`,
+        credit: `某商業付費圖庫（禁止轉載）`,
+        licenseKey: `restricted`,
+        licenseLabel: `版權所有・禁止未授權轉載`,
+        svgType: `water`
+      },
+      {
+        id: `img3`,
+        title: `淡水河口夕照與古蹟園區`,
+        credit: `新北市淡水區公所開放影像`,
+        licenseKey: `reuse`,
+        licenseLabel: `標示為允許再利用（CC BY）`,
+        svgType: `sunset`
+      },
+      {
+        id: `img4`,
+        title: `私人部落格旅遊攝影（僅供瀏覽）`,
+        credit: `某個人遊記（保留所有權利）`,
+        licenseKey: `restricted`,
+        licenseLabel: `未授權・禁止複製或改作`,
+        svgType: `street`
+      }
+    ];
+
+    var S4_STEPS_CORRECT = [
+      { id: `step1`, label: `在首頁按【圖片】`, icon: `image` },
+      { id: `step2`, label: `按下【相機圖示】`, icon: `camera` },
+      { id: `step3`, label: `點選【選擇檔案】`, icon: `folder-open` },
+      { id: `step4`, label: `確認【上傳圖片】`, icon: `upload` }
+    ];
+
+    var S4_STEPS_DISPLAY = [
+      { id: `step3`, label: `點選【選擇檔案】`, icon: `folder-open` },
+      { id: `step1`, label: `在首頁按【圖片】`, icon: `image` },
+      { id: `step4`, label: `確認【上傳圖片】`, icon: `upload` },
+      { id: `step2`, label: `按下【相機圖示】`, icon: `camera` }
+    ];
+
+    var S5A_CASES = [
+      {
+        id: `e1`,
+        statement: `小華只看了一個沒有署名的網路論壇貼文，就把錯誤的建城年代直接寫進社會課報告，沒有做任何查證。`,
+        correctAction: `stop`,
+        explain: `紅燈攔截！網路資料只能當參考，必須交叉查證作者、具名機構或官方文獻以確認資料是否正確。`
+      },
+      {
+        id: `e2`,
+        statement: `小美從網路下載他人未經授權的插畫，稍微改色改作後印成徽章拿到園遊會販賣。`,
+        correctAction: `stop`,
+        explain: `紅燈攔截！這同時觸犯了「複製、改作、販賣」等侵權行為，絕對禁止！`
+      },
+      {
+        id: `e3`,
+        statement: `阿哲透過圖片「工具」篩選出標示為允許再利用的淡水古蹟照片，放進簡報並寫上「圖片來源：新北市立圖書館」。`,
+        correctAction: `pass`,
+        explain: `綠燈通行！留意授權許可並清楚標註資料來源，是標準的數位素養表現。`
+      },
+      {
+        id: `e4`,
+        statement: `小琪把同學分享的付費電子書 PDF 檔案直接大量複製並公開散布給全校下載。`,
+        correctAction: `stop`,
+        explain: `紅燈攔截！未經授權大量「複製」與「散布」他人受保護著作屬於嚴重侵權行為。`
+      }
+    ];
+
+    var S5B_CHIPS = [
+      { id: `c1`, text: `淡水紅毛城紅磚拱廊晨光`, valid: true },
+      { id: `c2`, text: `提供單位：新北市立圖書館`, valid: true },
+      { id: `c3`, text: `來源：網路上隨便抓的`, valid: false },
+      { id: `c4`, text: `授權條款：標示為允許再利用（CC BY）`, valid: true },
+      { id: `c5`, text: `作者：Google 大神`, valid: false },
+      { id: `c6`, text: `資料來源：新北市立圖書館數位典藏`, valid: true }
+    ];
+
+    /* ============================================================
+       STATE MODEL (Lightweight JSON only, safe for notebookAppApi)
+       ============================================================ */
+    var gameState = {
+      s1aAnswers: {},
+      s1SelectedEngine: `Google`,
+      s1SelectedTab: `全部`,
+      s1bSolved: {},
+      s2ActiveScenario: `sc1`,
+      s2ActiveChoice: {},
+      s2ScenariosSolved: {},
+      s2PickedWords: [],
+      s2bDone: false,
+      s3Region: `all`,
+      s3Lang: `all`,
+      s3Time: `all`,
+      s3aDone: false,
+      s3License: `all`,
+      s3bPickedImgs: [],
+      s3bDone: false,
+      s4StepProgress: 0,
+      s4Case1: ``,
+      s4Case2: ``,
+      s5aAnswers: {},
+      s5bPickedChips: [],
+      s5bDone: false
+    };
+
+    /* ============================================================
+       PERSISTENCE HELPERS
+       ============================================================ */
+    async function saveAppProgress() {
+      if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === `function`) {
+        try {
+          await window.notebookAppApi.setAppState(gameState);
+        } catch (err) {
+          /* Ignore transient host write error */
+        }
+      }
+    }
+
+    function restoreFromState(saved) {
+      if (!saved || typeof saved !== `object`) return;
+      var keys = Object.keys(gameState);
+      for (var i = 0; i < keys.length; i++) {
+        var k = keys[i];
+        if (Object.prototype.hasOwnProperty.call(saved, k)) {
+          gameState[k] = saved[k];
+        }
+      }
+    }
+
+    /* ============================================================
+       STAGE COMPLETION & SCORE COMPUTATION
+       ============================================================ */
+    function isStage1Done() {
+      var aOk = S1A_BOOKS.every(function(b) { return gameState.s1aAnswers[b.id] === b.answer; });
+      var bOk = S1B_MISSIONS.every(function(m) { return gameState.s1bSolved[m.id] === true; });
+      return aOk && bOk;
+    }
+
+    function isStage2Done() {
+      var aOk = S2_SCENARIOS.every(function(s) { return gameState.s2ScenariosSolved[s.id] === true; });
+      return aOk && gameState.s2bDone;
+    }
+
+    function isStage3Done() {
+      return gameState.s3aDone && gameState.s3bDone;
+    }
+
+    function isStage4Done() {
+      return gameState.s4StepProgress === 4 &&
+             gameState.s4Case1 === `淡水紅毛城` &&
+             gameState.s4Case2 === `臺灣藍鵲`;
+    }
+
+    function isStage5Done() {
+      var aOk = S5A_CASES.every(function(c) { return gameState.s5aAnswers[c.id] === c.correctAction; });
+      return aOk && gameState.s5bDone;
+    }
+
+    function computeProgress() {
+      var stamps = [
+        isStage1Done(),
+        isStage2Done(),
+        isStage3Done(),
+        isStage4Done(),
+        isStage5Done()
+      ];
+      var count = stamps.filter(Boolean).length;
+      var score = 0;
+
+      /* Granular score out of 100 */
+      var s1aOk = S1A_BOOKS.filter(function(b) { return gameState.s1aAnswers[b.id] === b.answer; }).length;
+      var s1bOk = S1B_MISSIONS.filter(function(m) { return gameState.s1bSolved[m.id]; }).length;
+      score += Math.round(((s1aOk + s1bOk) / 6) * 20);
+
+      var s2aOk = S2_SCENARIOS.filter(function(s) { return gameState.s2ScenariosSolved[s.id]; }).length;
+      score += s2aOk * 3 + (gameState.s2bDone ? 8 : 0);
+
+      score += (gameState.s3aDone ? 10 : 0) + (gameState.s3bDone ? 10 : 0);
+
+      score += (gameState.s4StepProgress === 4 ? 8 : gameState.s4StepProgress * 2);
+      score += (gameState.s4Case1 === `淡水紅毛城` ? 6 : 0) + (gameState.s4Case2 === `臺灣藍鵲` ? 6 : 0);
+
+      var s5aOk = S5A_CASES.filter(function(c) { return gameState.s5aAnswers[c.id] === c.correctAction; }).length;
+      score += s5aOk * 3 + (gameState.s5bDone ? 8 : 0);
+
+      if (count === 5) score = 100;
+      return { stamps: stamps, count: count, score: score };
+    }
+
+    /* ============================================================
+       UI INTERACTION HANDLERS (All hoisted function declarations)
+       ============================================================ */
+    function toggleClue(bodyId, btn) {
+      var body = document.getElementById(bodyId);
+      if (!body || !btn) return;
+      var isHidden = body.hasAttribute(`hidden`);
+      if (isHidden) {
+        body.removeAttribute(`hidden`);
+        btn.setAttribute(`aria-expanded`, `true`);
+        btn.textContent = `收合提示詞`;
+      } else {
+        body.setAttribute(`hidden`, ``);
+        btn.setAttribute(`aria-expanded`, `false`);
+        btn.textContent = `展開提示詞`;
+      }
+    }
+
+    function answerS1A(bookId, choice) {
+      gameState.s1aAnswers[bookId] = choice;
+      renderStage1();
+      updatePassbook();
+      saveAppProgress();
+    }
+
+    function selectS1Engine(val) {
+      gameState.s1SelectedEngine = val;
+      renderStage1();
+      saveAppProgress();
+    }
+
+    function selectS1Tab(tabName) {
+      gameState.s1SelectedTab = tabName;
+      renderStage1();
+      saveAppProgress();
+    }
+
+    function applyS1Mission(missionId) {
+      var mission = S1B_MISSIONS.find(function(m) { return m.id === missionId; });
+      if (!mission) return;
+      var fb = document.getElementById(`stage1b-feedback`);
+      if (gameState.s1SelectedTab === mission.expectedType) {
+        gameState.s1bSolved[missionId] = true;
+        if (fb) {
+          fb.className = `feedback-box ok`;
+          fb.textContent = `使用 ${gameState.s1SelectedEngine}【${gameState.s1SelectedTab}】分頁成功！${mission.explain}`;
+        }
+      } else {
+        if (fb) {
+          fb.className = `feedback-box err`;
+          fb.textContent = `目前選擇的是【${gameState.s1SelectedTab}】分頁，還不完全適合「${mission.prompt}」，請切換上方對應資訊類型再試一次！`;
+        }
+      }
+      renderStage1();
+      updatePassbook();
+      saveAppProgress();
+    }
+
+    function switchS2Scenario(scId) {
+      gameState.s2ActiveScenario = scId;
+      renderStage2();
+      saveAppProgress();
+    }
+
+    function pickS2Option(scId, optIndex) {
+      var sc = S2_SCENARIOS.find(function(s) { return s.id === scId; });
+      if (!sc) return;
+      var opt = sc.options[optIndex];
+      if (!opt) return;
+      gameState.s2ActiveChoice = gameState.s2ActiveChoice || {};
+      gameState.s2ActiveChoice[scId] = optIndex;
+      if (opt.isBest) {
+        gameState.s2ScenariosSolved[scId] = true;
+      }
+      renderStage2();
+      updatePassbook();
+      saveAppProgress();
+    }
+
+    function toggleS2Word(wordId) {
+      var idx = gameState.s2PickedWords.indexOf(wordId);
+      if (idx >= 0) {
+        gameState.s2PickedWords.splice(idx, 1);
+      } else {
+        gameState.s2PickedWords.push(wordId);
+      }
+      gameState.s2bDone = false;
+      var fb = document.getElementById(`stage2b-feedback`);
+      if (fb) {
+        fb.className = `feedback-box info`;
+        fb.textContent = `提示：保留「對象 + 狀況 + 處理單位」三個核心短詞即可。`;
+      }
+      renderStage2B();
+      updatePassbook();
+      saveAppProgress();
+    }
+
+    function clearS2Words() {
+      gameState.s2PickedWords = [];
+      gameState.s2bDone = false;
+      renderStage2B();
+      updatePassbook();
+      saveAppProgress();
+    }
+
+    function verifyS2Condense() {
+      var pickedObjs = gameState.s2PickedWords.map(function(id) {
+        return S2B_WORDS.find(function(w) { return w.id === id; });
+      }).filter(Boolean);
+      var coreCount = pickedObjs.filter(function(w) { return w.core; }).length;
+      var nonCoreCount = pickedObjs.filter(function(w) { return !w.core; }).length;
+      var fb = document.getElementById(`stage2b-feedback`);
+      if (coreCount === 3 && nonCoreCount === 0) {
+        gameState.s2bDone = true;
+        if (fb) {
+          fb.className = `feedback-box ok`;
+          fb.textContent = `濃縮成功！「流浪貓 受傷 動物協會」去掉口語贅字並用空格串聯關鍵詞，已解鎖鑰匙鑄造條件！`;
+        }
+      } else {
+        gameState.s2bDone = false;
+        if (fb) {
+          fb.className = `feedback-box err`;
+          fb.textContent = `目前挑選有口語贅字或遺漏核心詞。請只保留「流浪貓」、「受傷」、「動物協會」3 個詞彙！`;
+        }
+      }
+      updatePassbook();
+      saveAppProgress();
+    }
+
+    function updateS3AFilters() {
+      var regEl = document.getElementById(`s3-region`);
+      var langEl = document.getElementById(`s3-lang`);
+      var timeEl = document.getElementById(`s3-time`);
+      if (regEl) gameState.s3Region = regEl.value;
+      if (langEl) gameState.s3Lang = langEl.value;
+      if (timeEl) gameState.s3Time = timeEl.value;
+      renderStage3A();
+      saveAppProgress();
+    }
+
+    function selectS3AResult(resId) {
+      var item = S3A_RESULTS.find(function(r) { return r.id === resId; });
+      var fb = document.getElementById(`stage3a-feedback`);
+      if (!item) return;
+      var filterExact = (gameState.s3Region === `tw` && gameState.s3Lang === `zh` && gameState.s3Time === `week`);
+      if (!filterExact) {
+        if (fb) {
+          fb.className = `feedback-box err`;
+          fb.textContent = `請先用上方的【工具】選單把條件鎖定為：台灣 ＋ 中文 ＋ 過去 1 週，過濾掉舊資料與外語頁面後再鎖定情報！`;
+        }
+        return;
+      }
+      if (item.isTarget) {
+        gameState.s3aDone = true;
+        if (fb) {
+          fb.className = `feedback-box ok`;
+          fb.textContent = `過濾與鎖定成功！你成功運用【工具】找到本週最新台灣淡水古蹟活動公告。`;
+        }
+      }
+      renderStage3A();
+      updatePassbook();
+      saveAppProgress();
+    }
+
+    function updateS3BLicense() {
+      var licEl = document.getElementById(`s3-license`);
+      if (licEl) gameState.s3License = licEl.value;
+      renderStage3B();
+      saveAppProgress();
+    }
+
+    function toggleS3BImage(imgId) {
+      var img = S3B_IMAGES.find(function(x) { return x.id === imgId; });
+      var fb = document.getElementById(`stage3b-feedback`);
+      if (!img) return;
+      if (gameState.s3License !== `reuse`) {
+        if (fb) {
+          fb.className = `feedback-box err`;
+          fb.textContent = `提示：先點擊上方【使用權限】下拉選單，切換為「標示為允許再利用」，安全篩選後再挑選圖片！`;
+        }
+        return;
+      }
+      if (img.licenseKey !== `reuse`) {
+        if (fb) {
+          fb.className = `feedback-box err`;
+          fb.textContent = `這張圖片受版權嚴格保護，不能放入公開簡報中！`;
+        }
+        return;
+      }
+      var idx = gameState.s3bPickedImgs.indexOf(imgId);
+      if (idx >= 0) {
+        gameState.s3bPickedImgs.splice(idx, 1);
+      } else {
+        gameState.s3bPickedImgs.push(imgId);
+      }
+      if (gameState.s3bPickedImgs.length === 2) {
+        gameState.s3bDone = true;
+        if (fb) {
+          fb.className = `feedback-box ok`;
+          fb.textContent = `完美！你透過使用權限篩選收集了 2 張允許再利用的合法素材，請記得於第五關標註來源！`;
+        }
+      } else {
+        gameState.s3bDone = false;
+        if (fb) {
+          fb.className = `feedback-box info`;
+          fb.textContent = `已選 ${gameState.s3bPickedImgs.length} / 2 張允許再利用的圖片，請繼續挑選。`;
+        }
+      }
+      renderStage3B();
+      updatePassbook();
+      saveAppProgress();
+    }
+
+    function clickS4Step(stepId) {
+      var expected = S4_STEPS_CORRECT[gameState.s4StepProgress];
+      var fb = document.getElementById(`s4-step-feedback`);
+      if (!expected) return;
+      if (stepId === expected.id) {
+        gameState.s4StepProgress += 1;
+        if (fb) {
+          if (gameState.s4StepProgress < 4) {
+            fb.className = `feedback-box ok`;
+            fb.textContent = `步驟 ${gameState.s4StepProgress} 完成！請繼續執行第 ${gameState.s4StepProgress + 1} 步。`;
+          } else {
+            fb.className = `feedback-box ok`;
+            fb.textContent = `以圖找圖四步驟全數完成！視覺比對結果已顯示於下方，請完成兩道影像鑑識題！`;
+          }
+        }
+      } else {
+        if (fb) {
+          fb.className = `feedback-box err`;
+          fb.textContent = `順序不對喔！請對照提示詞「圖片 → 相機圖示 → 選擇檔案 → 上傳圖片」，目前應執行第 ${gameState.s4StepProgress + 1} 步。`;
+        }
+      }
+      renderStage4();
+      updatePassbook();
+      saveAppProgress();
+    }
+
+    function answerS4Case(caseNum, choice) {
+      if (caseNum === 1) gameState.s4Case1 = choice;
+      if (caseNum === 2) gameState.s4Case2 = choice;
+      renderStage4();
+      updatePassbook();
+      saveAppProgress();
+    }
+
+    function answerS5A(caseId, action) {
+      gameState.s5aAnswers[caseId] = action;
+      renderStage5A();
+      updatePassbook();
+      saveAppProgress();
+    }
+
+    function toggleS5Chip(chipId) {
+      var idx = gameState.s5bPickedChips.indexOf(chipId);
+      if (idx >= 0) {
+        gameState.s5bPickedChips.splice(idx, 1);
+      } else {
+        gameState.s5bPickedChips.push(chipId);
+      }
+      gameState.s5bDone = false;
+      var fb = document.getElementById(`stage5b-feedback`);
+      if (fb) {
+        fb.className = `feedback-box info`;
+        fb.textContent = `黃金公式：題名 ＋ 提供單位／作者 ＋ 授權標示 ＋ 出處來源。`;
+      }
+      renderStage5B();
+      updatePassbook();
+      saveAppProgress();
+    }
+
+    function clearS5Citation() {
+      gameState.s5bPickedChips = [];
+      gameState.s5bDone = false;
+      renderStage5B();
+      updatePassbook();
+      saveAppProgress();
+    }
+
+    function verifyS5Citation() {
+      var picked = gameState.s5bPickedChips.map(function(id) {
+        return S5B_CHIPS.find(function(c) { return c.id === id; });
+      }).filter(Boolean);
+      var validCount = picked.filter(function(c) { return c.valid; }).length;
+      var badCount = picked.filter(function(c) { return !c.valid; }).length;
+      var fb = document.getElementById(`stage5b-feedback`);
+      if (validCount === 4 && badCount === 0) {
+        gameState.s5bDone = true;
+        if (fb) {
+          fb.className = `feedback-box ok`;
+          fb.textContent = `終極審核通過！你組裝出完整且負責任的「題名 + 單位 + 授權 + 來源」標註格式！`;
+        }
+      } else {
+        gameState.s5bDone = false;
+        if (fb) {
+          fb.className = `feedback-box err`;
+          fb.textContent = `請剔除「網路上隨便抓的」、「Google 大神」等錯誤歸屬，選齊 4 個正式引註積木！`;
+        }
+      }
+      updatePassbook();
+      saveAppProgress();
+    }
+
+    function handleReset(btn) {
+      if (!btn) return;
+      var msg = document.getElementById(`passbook-msg`);
+      if (btn.dataset.armed !== `true`) {
+        btn.dataset.armed = `true`;
+        btn.textContent = `再次點擊確認重置`;
+        if (msg) msg.textContent = `注意：再次點擊即可清除所有闖關紀錄。`;
+        return;
+      }
+      btn.dataset.armed = `false`;
+      btn.innerHTML = `<i data-lucide="rotate-ccw" aria-hidden="true"></i> 重置進度`;
+      if (msg) msg.textContent = `已重置闖關紀錄，祝你挑戰順利！`;
+
+      gameState = {
+        s1aAnswers: {},
+        s1SelectedEngine: `Google`,
+        s1SelectedTab: `全部`,
+        s1bSolved: {},
+        s2ActiveScenario: `sc1`,
+        s2ActiveChoice: {},
+        s2ScenariosSolved: {},
+        s2PickedWords: [],
+        s2bDone: false,
+        s3Region: `all`,
+        s3Lang: `all`,
+        s3Time: `all`,
+        s3aDone: false,
+        s3License: `all`,
+        s3bPickedImgs: [],
+        s3bDone: false,
+        s4StepProgress: 0,
+        s4Case1: ``,
+        s4Case2: ``,
+        s5aAnswers: {},
+        s5bPickedChips: [],
+        s5bDone: false
+      };
+
+      var regEl = document.getElementById(`s3-region`);
+      var langEl = document.getElementById(`s3-lang`);
+      var timeEl = document.getElementById(`s3-time`);
+      var licEl = document.getElementById(`s3-license`);
+      if (regEl) regEl.value = `all`;
+      if (langEl) langEl.value = `all`;
+      if (timeEl) timeEl.value = `all`;
+      if (licEl) licEl.value = `all`;
+
+      renderAll();
+      saveAppProgress();
+    }
+
+    function exportCertificate() {
+      var prog = computeProgress();
+      var lines = [
+        `==================================================`,
+        `  從找得到變成找得準：圖書館資訊檢索與數位素養結業報告`,
+        `==================================================`,
+        `目前通關印章：${prog.count} / 5 枚`,
+        `數位素養積分：${prog.score} / 100 分`,
+        `--------------------------------------------------`,
+        `[第一關] 分類秩序與搜捕達人：${prog.stamps[0] ? `已通關` : `進行中`}`,
+        `[第二關] 關鍵字精準配對戰　：${prog.stamps[1] ? `已通關` : `進行中`}`,
+        `[第三關] 最新情報與合法素材：${prog.stamps[2] ? `已通關` : `進行中`}`,
+        `[第四關] 無名照片以圖找圖　：${prog.stamps[3] ? `已通關` : `進行中`}`,
+        `[第五關] 查證與版權標註試煉：${prog.stamps[4] ? `已通關` : `進行中`}`,
+        `--------------------------------------------------`,
+        `數位素養備忘：`,
+        `1. 熟悉中圖法十大類口訣與搜尋引擎資訊類型切換。`,
+        `2. 多個關鍵字中間空一格，長句濃縮並替換同義詞。`,
+        `3. 善用工具篩選台灣/中文/過去1週及允許再利用權限。`,
+        `4. 以圖找圖四步驟：圖片 → 相機圖示 → 選擇檔案 → 上傳圖片。`,
+        `5. 網路資料僅供參考，嚴禁侵權並確實標註來源。`,
+        `==================================================`
+      ];
+      var content = lines.join(`\n`);
+      if (window.notebookAppApi && typeof window.notebookAppApi.triggerFileDownload === `function`) {
+        window.notebookAppApi.triggerFileDownload({
+          content: content,
+          contentType: `text/plain`,
+          encoding: `UTF-8`,
+          filename: `library-search-quest-report.txt`
+        });
+      } else {
+        var msg = document.getElementById(`passbook-msg`);
+        if (msg) msg.textContent = `目前積分 ${prog.score} / 100 分（共獲得 ${prog.count} 枚印章）。`;
+      }
+    }
+
+    /* ============================================================
+       RENDER FUNCTIONS
+       ============================================================ */
+    function renderStage1() {
+      var listEl = document.getElementById(`stage1a-list`);
+      if (listEl) {
+        var html = S1A_BOOKS.map(function(book) {
+          var chosen = gameState.s1aAnswers[book.id] || ``;
+          var isRight = chosen === book.answer;
+          var btns = book.options.map(function(opt) {
+            var cls = `choice-btn`;
+            if (chosen === opt) {
+              cls += (opt === book.answer) ? ` correct` : ` wrong`;
+            }
+            return `<button type="button" class="${cls}" onclick="answerS1A('${book.id}', '${opt}')">${opt}</button>`;
+          }).join(``);
+          var note = ``;
+          if (chosen) {
+            note = isRight
+              ? `<div class="feedback-box ok">分類正確！${book.callExample}</div>`
+              : `<div class="feedback-box err">再想一下十大類口訣喔！提示：${book.hint}</div>`;
+          }
+          return `
+            <div class="book-card">
+              <strong>${book.title}</strong>
+              <span class="kicker-magenta">主題線索：${book.hint}</span>
+              <div class="choice-row">${btns}</div>
+              ${note}
+            </div>
+          `;
+        }).join(``);
+        listEl.innerHTML = html;
+      }
+
+      var s1aCorrectCount = S1A_BOOKS.filter(function(b) { return gameState.s1aAnswers[b.id] === b.answer; }).length;
+      var s1aFb = document.getElementById(`stage1a-feedback`);
+      if (s1aFb) {
+        if (s1aCorrectCount === S1A_BOOKS.length) {
+          s1aFb.className = `feedback-box ok`;
+          s1aFb.textContent = `任務 1A 完成！你已掌握《中文圖書分類法》基本大綱秩序。`;
+        } else {
+          s1aFb.className = `feedback-box info`;
+          s1aFb.textContent = `目前答對 ${s1aCorrectCount} / ${S1A_BOOKS.length} 題，請完成全部歸架！`;
+        }
+      }
+
+      var engineEl = document.getElementById(`s1-engine-select`);
+      if (engineEl) engineEl.value = gameState.s1SelectedEngine;
+
+      var tabBtns = document.querySelectorAll(`#s1-type-tabs .search-tab`);
+      tabBtns.forEach(function(btn) {
+        if (btn.dataset.type === gameState.s1SelectedTab) {
+          btn.classList.add(`active`);
+        } else {
+          btn.classList.remove(`active`);
+        }
+      });
+
+      var missionsEl = document.getElementById(`s1b-missions`);
+      if (missionsEl) {
+        missionsEl.innerHTML = S1B_MISSIONS.map(function(m) {
+          var solved = !!gameState.s1bSolved[m.id];
+          return `
+            <div class="book-card">
+              <span>${m.prompt}</span>
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:var(--space-sm); flex-wrap:wrap;">
+                <span class="stamp stamp-zh ${solved ? `stamp-done` : ``}">${solved ? `已配對：${m.expectedType}` : `等待配對`}</span>
+                <button type="button" class="btn btn-secondary btn-sm" onclick="applyS1Mission('${m.id}')">
+                  套用目前分頁（${gameState.s1SelectedTab}）
+                </button>
+              </div>
+            </div>
+          `;
+        }).join(``);
+      }
+    }
+
+    function renderStage2() {
+      var tabsEl = document.getElementById(`s2-scenario-tabs`);
+      var stageEl = document.getElementById(`s2-scenario-stage`);
+      if (tabsEl) {
+        tabsEl.innerHTML = S2_SCENARIOS.map(function(sc) {
+          var active = sc.id === gameState.s2ActiveScenario;
+          var done = !!gameState.s2ScenariosSolved[sc.id];
+          var cls = `scenario-tab` + (active ? ` active` : ``) + (done ? ` done` : ``);
+          return `
+            <button type="button" role="tab" aria-selected="${active}" class="${cls}" onclick="switchS2Scenario('${sc.id}')">
+              <span>${sc.tabTitle}</span>
+              <span class="field-label" style="color:inherit;">${done ? `已破解` : `待挑戰`}</span>
+            </button>
+          `;
+        }).join(``);
+      }
+
+      if (stageEl) {
+        var cur = S2_SCENARIOS.find(function(s) { return s.id === gameState.s2ActiveScenario; }) || S2_SCENARIOS[0];
+        var chosenIdx = (gameState.s2ActiveChoice && typeof gameState.s2ActiveChoice[cur.id] === `number`)
+          ? gameState.s2ActiveChoice[cur.id]
+          : -1;
+        var btnsHtml = cur.options.map(function(opt, idx) {
+          var cls = `choice-btn`;
+          if (chosenIdx === idx) {
+            cls += opt.isBest ? ` correct` : ` wrong`;
+          }
+          return `<button type="button" class="${cls}" onclick="pickS2Option('${cur.id}', ${idx})">${opt.label}</button>`;
+        }).join(``);
+
+        var simPreview = `<div class="feedback-box info">請點擊上方三組關鍵字比較搜尋結果精準度。</div>`;
+        if (chosenIdx >= 0) {
+          var selectedOpt = cur.options[chosenIdx];
+          simPreview = `
+            <div class="sim-result-card">
+              <span class="sim-hit-count">模擬搜尋引擎回傳筆數：${selectedOpt.hits}</span>
+              <strong>結果摘要：${selectedOpt.preview}</strong>
+              <div class="feedback-box ${selectedOpt.isBest ? `ok` : `err`}">${selectedOpt.reason}</div>
+            </div>
+          `;
+        }
+
+        stageEl.innerHTML = `
+          <div class="task-panel">
+            <strong>${cur.question}</strong>
+            <div class="choice-row">${btnsHtml}</div>
+            ${simPreview}
+          </div>
+        `;
+      }
+      renderStage2B();
+    }
+
+    function renderStage2B() {
+      var poolEl = document.getElementById(`s2-word-pool`);
+      var queryEl = document.getElementById(`s2-assembled-query`);
+      if (poolEl) {
+        poolEl.innerHTML = S2B_WORDS.map(function(w) {
+          var picked = gameState.s2PickedWords.indexOf(w.id) >= 0;
+          return `<button type="button" class="word-chip ${picked ? `picked` : ``}" onclick="toggleS2Word('${w.id}')">${w.text}</button>`;
+        }).join(``);
+      }
+      if (queryEl) {
+        var texts = gameState.s2PickedWords.map(function(id) {
+          var found = S2B_WORDS.find(function(w) { return w.id === id; });
+          return found ? found.text : ``;
+        }).filter(Boolean);
+        queryEl.textContent = texts.length ? texts.join(` `) : `（尚未選取詞彙）`;
+      }
+      if (gameState.s2bDone) {
+        var fb = document.getElementById(`stage2b-feedback`);
+        if (fb) {
+          fb.className = `feedback-box ok`;
+          fb.textContent = `濃縮成功！「流浪貓 受傷 動物協會」去掉口語贅字並用空格串聯關鍵詞！`;
+        }
+      }
+    }
+
+    function renderStage3A() {
+      var regEl = document.getElementById(`s3-region`);
+      var langEl = document.getElementById(`s3-lang`);
+      var timeEl = document.getElementById(`s3-time`);
+      if (regEl) regEl.value = gameState.s3Region;
+      if (langEl) langEl.value = gameState.s3Lang;
+      if (timeEl) timeEl.value = gameState.s3Time;
+
+      var feedEl = document.getElementById(`s3a-results`);
+      if (feedEl) {
+        feedEl.innerHTML = S3A_RESULTS.map(function(r) {
+          var matchRegion = gameState.s3Region === `all` || gameState.s3Region === r.region;
+          var matchLang = gameState.s3Lang === `all` || gameState.s3Lang === r.lang;
+          var matchTime = gameState.s3Time === `all` || gameState.s3Time === r.time;
+          var visible = matchRegion && matchLang && matchTime;
+          var btnLabel = (gameState.s3aDone && r.isTarget) ? `已鎖定最新情報` : `鎖定這筆情報`;
+          return `
+            <div class="serp-item ${visible ? `` : `dimmed`}">
+              <div>
+                <div class="serp-crumb">${r.crumb}</div>
+                <div class="serp-title">${r.title}</div>
+                <div style="font-size:var(--label-size);">${r.snippet}</div>
+              </div>
+              <button type="button" class="btn btn-secondary btn-sm" ${visible ? `` : `disabled`} onclick="selectS3AResult('${r.id}')">
+                ${btnLabel}
+              </button>
+            </div>
+          `;
+        }).join(``);
+      }
+
+      if (gameState.s3aDone) {
+        var fb = document.getElementById(`stage3a-feedback`);
+        if (fb) {
+          fb.className = `feedback-box ok`;
+          fb.textContent = `過濾與鎖定成功！你成功運用【工具】找到本週最新台灣淡水古蹟活動公告。`;
+        }
+      }
+    }
+
+    function renderMediaSvg(type) {
+      if (type === `fort`) {
+        return `<svg viewBox="0 0 180 110" width="100%" height="100%" aria-hidden="true"><rect width="180" height="110" fill="var(--background)"/><rect x="35" y="30" width="110" height="60" fill="var(--data-4)" stroke="var(--outline)" stroke-width="2"/><path d="M52 90 V58 A14 14 0 0 1 80 58 V90 Z" fill="var(--surface-container-high)" stroke="var(--outline)" stroke-width="2"/><path d="M100 90 V58 A14 14 0 0 1 128 58 V90 Z" fill="var(--surface-container-high)" stroke="var(--outline)" stroke-width="2"/></svg>`;
+      }
+      if (type === `sunset`) {
+        return `<svg viewBox="0 0 180 110" width="100%" height="100%" aria-hidden="true"><rect width="180" height="110" fill="var(--surface-container-high)"/><circle cx="90" cy="54" r="24" fill="var(--secondary)" stroke="var(--outline)" stroke-width="2"/><rect x="0" y="68" width="180" height="42" fill="var(--primary)" stroke="var(--outline)" stroke-width="2"/></svg>`;
+      }
+      if (type === `water`) {
+        return `<svg viewBox="0 0 180 110" width="100%" height="100%" aria-hidden="true"><rect width="180" height="110" fill="var(--surface-container)"/><line x1="0" y1="0" x2="180" y2="110" stroke="var(--error)" stroke-width="2"/><line x1="180" y1="0" x2="0" y2="110" stroke="var(--error)" stroke-width="2"/><text x="90" y="60" text-anchor="middle" fill="var(--on-surface)" font-size="14" font-weight="700">SAMPLE ONLY</text></svg>`;
+      }
+      return `<svg viewBox="0 0 180 110" width="100%" height="100%" aria-hidden="true"><rect width="180" height="110" fill="var(--surface-container)"/><rect x="30" y="25" width="120" height="60" fill="var(--surface-container-low)" stroke="var(--outline)" stroke-width="2" stroke-dasharray="4 3"/><text x="90" y="60" text-anchor="middle" fill="var(--on-surface)" font-size="12" font-weight="700">未開放授權影像</text></svg>`;
+    }
+
+    function renderStage3B() {
+      var licEl = document.getElementById(`s3-license`);
+      if (licEl) licEl.value = gameState.s3License;
+      var countEl = document.getElementById(`s3b-count-label`);
+      if (countEl) countEl.textContent = `已選 ${gameState.s3bPickedImgs.length} / 2 張合法圖片`;
+
+      var galEl = document.getElementById(`s3b-gallery`);
+      if (galEl) {
+        galEl.innerHTML = S3B_IMAGES.map(function(img) {
+          var visible = gameState.s3License === `all` || gameState.s3License === img.licenseKey;
+          var picked = gameState.s3bPickedImgs.indexOf(img.id) >= 0;
+          var cls = `media-card` + (picked ? ` picked-ok` : ``) + (visible ? `` : ` filtered-out`);
+          return `
+            <div class="${cls}">
+              <div class="art-frame">${renderMediaSvg(img.svgType)}</div>
+              <strong>${img.title}</strong>
+              <span class="field-label">${img.credit}</span>
+              <span class="kicker-magenta">${img.licenseLabel}</span>
+              <button type="button" class="btn btn-secondary btn-sm" ${visible ? `` : `disabled`} onclick="toggleS3BImage('${img.id}')">
+                ${picked ? `已放入報告素材籃` : `選取這張素材`}
+              </button>
+            </div>
+          `;
+        }).join(``);
+      }
+
+      if (gameState.s3bDone) {
+        var fb = document.getElementById(`stage3b-feedback`);
+        if (fb) {
+          fb.className = `feedback-box ok`;
+          fb.textContent = `完美！你透過使用權限篩選收集了 2 張允許再利用的合法素材！`;
+        }
+      }
+    }
+
+    function renderStage4() {
+      var btnsEl = document.getElementById(`s4-step-buttons`);
+      if (btnsEl) {
+        btnsEl.innerHTML = S4_STEPS_DISPLAY.map(function(st) {
+          var stepIdx = S4_STEPS_CORRECT.findIndex(function(x) { return x.id === st.id; });
+          var done = stepIdx < gameState.s4StepProgress;
+          return `
+            <button type="button" class="step-btn ${done ? `step-done` : ``}" onclick="clickS4Step('${st.id}')">
+              <i data-lucide="${st.icon}" aria-hidden="true"></i>
+              <span>${st.label}</span>
+            </button>
+          `;
+        }).join(``);
+      }
+
+      var vpText = document.getElementById(`s4-viewport-text`);
+      var recogEl = document.getElementById(`s4-recognition-area`);
+      var statusMap = [
+        `等待玩家開啟【圖片】搜尋模式……`,
+        `步驟 1 完成：已進入圖片搜尋首頁！請按下【相機圖示】啟動以圖找圖。`,
+        `步驟 2 完成：相機上傳面板已開啟！請點選【選擇檔案】。`,
+        `步驟 3 完成：已載入無名照片檔案 MYSTERY_01.SVG！請按下【上傳圖片】進行比對。`,
+        `步驟 4 完成：比對完成！系統回傳「視覺相似建築」與延伸鳥類特徵結果，請下方作答。`
+      ];
+      if (vpText) vpText.textContent = statusMap[gameState.s4StepProgress] || statusMap[0];
+
+      if (recogEl) {
+        if (gameState.s4StepProgress === 4) {
+          recogEl.removeAttribute(`hidden`);
+        } else {
+          recogEl.setAttribute(`hidden`, ``);
+        }
+      }
+
+      var c1El = document.getElementById(`s4-case1-choices`);
+      if (c1El) {
+        var opts1 = [`臺南安平古堡`, `淡水紅毛城`, `高雄英國領事館`];
+        c1El.innerHTML = opts1.map(function(o) {
+          var cls = `choice-btn`;
+          if (gameState.s4Case1 === o) {
+            cls += (o === `淡水紅毛城`) ? ` correct` : ` wrong`;
+          }
+          return `<button type="button" class="${cls}" onclick="answerS4Case(1, '${o}')">${o}</button>`;
+        }).join(``);
+      }
+
+      var c2El = document.getElementById(`s4-case2-choices`);
+      if (c2El) {
+        var opts2 = [`臺灣藍鵲`, `五色鳥`, `白頭翁`];
+        c2El.innerHTML = opts2.map(function(o) {
+          var cls = `choice-btn`;
+          if (gameState.s4Case2 === o) {
+            cls += (o === `臺灣藍鵲`) ? ` correct` : ` wrong`;
+          }
+          return `<button type="button" class="${cls}" onclick="answerS4Case(2, '${o}')">${o}</button>`;
+        }).join(``);
+      }
+
+      var fb4 = document.getElementById(`stage4b-feedback`);
+      if (fb4 && gameState.s4StepProgress === 4) {
+        if (gameState.s4Case1 === `淡水紅毛城` && gameState.s4Case2 === `臺灣藍鵲`) {
+          fb4.className = `feedback-box ok`;
+          fb4.textContent = `神探鑑識全勝！這棟建築物正是淡水紅毛城，延伸鳥類為臺灣藍鵲。`;
+        } else if (gameState.s4Case1 || gameState.s4Case2) {
+          fb4.className = `feedback-box info`;
+          fb4.textContent = `提示：觀察紅磚方堡三連拱廊與藍羽紅喙長尾特徵，完成兩題鑑識！`;
+        }
+      } else if (fb4) {
+        fb4.className = `feedback-box info`;
+        fb4.textContent = `請比對兩張影像的視覺特徵並選出正確答案！`;
+      }
+      if (window.lucide && typeof window.lucide.createIcons === `function`) {
+        window.lucide.createIcons();
+      }
+    }
+
+    function renderStage5A() {
+      var listEl = document.getElementById(`s5a-list`);
+      if (listEl) {
+        listEl.innerHTML = S5A_CASES.map(function(c) {
+          var chosen = gameState.s5aAnswers[c.id] || ``;
+          var passCls = `choice-btn` + (chosen === `pass` ? (c.correctAction === `pass` ? ` correct` : ` wrong`) : ``);
+          var stopCls = `choice-btn` + (chosen === `stop` ? (c.correctAction === `stop` ? ` correct` : ` wrong`) : ``);
+          var note = ``;
+          if (chosen) {
+            var isRight = chosen === c.correctAction;
+            note = `<div class="feedback-box ${isRight ? `ok` : `err`}">${c.explain}</div>`;
+          }
+          return `
+            <div class="ethical-case">
+              <span>${c.statement}</span>
+              <div class="choice-row">
+                <button type="button" class="${passCls}" onclick="answerS5A('${c.id}', 'pass')">綠燈通行（合規）</button>
+                <button type="button" class="${stopCls}" onclick="answerS5A('${c.id}', 'stop')">紅燈攔截（違規／需查證）</button>
+              </div>
+              ${note}
+            </div>
+          `;
+        }).join(``);
+      }
+
+      var okCount = S5A_CASES.filter(function(c) { return gameState.s5aAnswers[c.id] === c.correctAction; }).length;
+      var fb = document.getElementById(`stage5a-feedback`);
+      if (fb) {
+        if (okCount === S5A_CASES.length) {
+          fb.className = `feedback-box ok`;
+          fb.textContent = `試煉 5A 全對！你已熟知查證義務與散布、複製、改作、販賣四大侵權紅線。`;
+        } else {
+          fb.className = `feedback-box info`;
+          fb.textContent = `目前通過 ${okCount} / ${S5A_CASES.length} 題，請完成全部情境判斷！`;
+        }
+      }
+    }
+
+    function renderStage5B() {
+      var poolEl = document.getElementById(`s5-citation-pool`);
+      var prevEl = document.getElementById(`s5-citation-preview`);
+      if (poolEl) {
+        poolEl.innerHTML = S5B_CHIPS.map(function(ch) {
+          var picked = gameState.s5bPickedChips.indexOf(ch.id) >= 0;
+          return `<button type="button" class="word-chip ${picked ? `picked` : ``}" onclick="toggleS5Chip('${ch.id}')">${ch.text}</button>`;
+        }).join(``);
+      }
+      if (prevEl) {
+        var texts = gameState.s5bPickedChips.map(function(id) {
+          var f = S5B_CHIPS.find(function(c) { return c.id === id; });
+          return f ? f.text : ``;
+        }).filter(Boolean);
+        prevEl.textContent = texts.length ? texts.join(` ／ `) : `（點選上方積木，在此處組裝完整資料來源標註）`;
+      }
+      if (gameState.s5bDone) {
+        var fb = document.getElementById(`stage5b-feedback`);
+        if (fb) {
+          fb.className = `feedback-box ok`;
+          fb.textContent = `終極審核通過！你組裝出完整且負責任的「題名 + 單位 + 授權 + 來源」標註格式！`;
+        }
+      }
+    }
+
+    function updatePassbook() {
+      var prog = computeProgress();
+      var stampsEl = document.getElementById(`metric-stamps`);
+      var scoreEl = document.getElementById(`metric-score`);
+      var rankEl = document.getElementById(`quest-rank-badge`);
+      if (stampsEl) stampsEl.textContent = `${prog.count} / 5`;
+      if (scoreEl) scoreEl.textContent = `${prog.score} / 100`;
+
+      var ranks = [`見習讀者`, `分類學徒`, `檢索快手`, `過濾專家`, `影像神探`, `圖書館檢索大宗師`];
+      if (rankEl) {
+        rankEl.textContent = ranks[prog.count] || ranks[0];
+        if (prog.count === 5) rankEl.classList.add(`stamp-done`);
+        else rankEl.classList.remove(`stamp-done`);
+      }
+
+      var badgeNames = [
+        `起點羅盤印章`,
+        `鑰匙鑄造印章`,
+        `時空濾鏡印章`,
+        `神探透鏡印章`,
+        `終極守門員金印`
+      ];
+
+      for (var i = 0; i < 5; i++) {
+        var num = i + 1;
+        var slot = document.getElementById(`slot-${num}`);
+        var status = document.getElementById(`slot-status-${num}`);
+        var badge = document.getElementById(`badge-stage-${num}`);
+        if (slot && status) {
+          if (prog.stamps[i]) {
+            slot.classList.add(`unlocked`);
+            status.textContent = `已獲章`;
+          } else {
+            slot.classList.remove(`unlocked`);
+            status.textContent = `未解鎖`;
+          }
+        }
+        if (badge) {
+          if (prog.stamps[i]) {
+            badge.classList.add(`stamp-done`);
+            badge.textContent = `STAGE 0${num} // 已獲「${badgeNames[i]}」`;
+          } else {
+            badge.classList.remove(`stamp-done`);
+            badge.textContent = `STAGE 0${num} // 挑戰進行中`;
+          }
+        }
+      }
+
+      var vStamp = document.getElementById(`victory-stamp`);
+      var vHead = document.getElementById(`victory-headline`);
+      var vDesc = document.getElementById(`victory-desc`);
+      if (vStamp && vHead && vDesc) {
+        if (prog.count === 5) {
+          vStamp.className = `stamp stamp-done stamp-zh`;
+          vStamp.textContent = `ALL STAMPS UNLOCKED // 100 分全破達成`;
+          vHead.textContent = `恭喜晉升：圖書館資訊檢索與數位素養大宗師！`;
+          vDesc.textContent = `你已經成功解鎖全部 5 枚實戰印章——從認識中圖法分類秩序、鍛造空格分隔的關鍵字、篩選時空與合法使用權限、以圖找圖辨識未知照片，到嚴守查證與授權標註倫理。現在可以點擊右側按鈕下載你的專屬學習通關證書！`;
+        } else {
+          vStamp.className = `stamp stamp-zh`;
+          vStamp.textContent = `進度總覽：已完成 ${prog.count} / 5 關`;
+          vHead.textContent = `五道關卡挑戰進行中`;
+          vDesc.textContent = `完成上述 5 關實戰演練後，你的圖書館資訊檢索與數位素養集章護照將會全數點亮，並升級為「圖書館檢索大宗師」！`;
+        }
+      }
+    }
+
+    function renderAll() {
+      renderStage1();
+      renderStage2();
+      renderStage3A();
+      renderStage3B();
+      renderStage4();
+      renderStage5A();
+      renderStage5B();
+      updatePassbook();
+      if (window.lucide && typeof window.lucide.createIcons === `function`) {
+        window.lucide.createIcons();
+      }
+    }
+
+    async function initQuestApp() {
+      var saved = null;
+      if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === `function`) {
+        try {
+          saved = await window.notebookAppApi.getAppState();
+        } catch (err) {
+          saved = null;
+        }
+      }
+      if (saved) {
+        restoreFromState(saved);
+      }
+      renderAll();
+      if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === `function`) {
+        window.notebookAppApi.notifyAppReady();
+      }
+    }
+
+    document.addEventListener(`DOMContentLoaded`, function() {
+      initQuestApp();
+    });
+  </script>
+</body>
+</html>
